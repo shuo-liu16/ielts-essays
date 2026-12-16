@@ -10,12 +10,12 @@
     { "en": "Let us first consider the pros of traditional, classroom-based learning. From the time of the ancient Greeks and Chinese and perhaps before, we have clung to the idea of a “teacher”, one who shares his/her wisdom and expertise. This model has been tested and survived the ages. Teachers not only can share knowledge, but they can assess, correct and motivate students. Truly there is great value in this.", "zh": "先来看看传统课堂教学的优点。自古希腊人与古代中国人以来，或许更早，我们一直坚守着“教师”这一观念——一个分享其智慧与专长的人。这一模式历经检验，穿越岁月而存续。教师不仅能传授知识，还能评估、纠正并激励学生。这其中的确蕴含着巨大的价值。" },
     { "en": "That said, remote learning also has its own upside. Consider, for example, students who live in remote areas without roads or funds to pay for tuition to attend a school far away... an Internet connection solves this. Also, there is something to be said for students being more independent learners, and online learning develops this skill.", "zh": "话虽如此，远程学习也有自身的长处。例如，有些学生生活在偏远地区，既没有道路，也没有足够的学费去远方的学校就读……一根网线就解决了这个问题。此外，学生成为更独立的学习者这件事本身也值得称道，而在线学习正好培养了这一能力。" },
     { "en": "So the question really is not “Which one?” but rather, “How we can combine both?” It seems perfectly reasonable that students attend some classes in person, but also use the web to communicate with other students and professors as well as research various topics. Countries and societies need to assess which approach and balance works best for them.", "zh": "所以真正的问题不是“选哪一种”，而是“我们如何将两者结合起来”。学生亲自去上一些课，同时利用网络与其他学生和教授交流、研究各类话题，这看起来完全合理。各国与社会需要评估：哪种方式、怎样的平衡最适合自己。" },
-    { "en": "So while we should harness the potential of new technology that makes remote learning possible, we should not neglect the importance of traditional learning. Students without teachers will surely be lost; but students who simply rely on teachers for knowledge are not really learning.", "zh": "因此，我们固然应当善用让远程学习成为可能的新技术的潜力，却也不应忽视传统学习的重要性。没有老师的学生固然会迷失方向；但仅仅依赖老师获取知识的学生，并没有真正在学习。" }
+    { "en": "So while we should harness the potential of new technology that makes remote learning possible, we should not neglect the importance of traditional learning. Student without teachers will surely be lost; but students who simply rely on teachers for knowledge are not really learning.", "zh": "因此，我们固然应当善用让远程学习成为可能的新技术的潜力，却也不应忽视传统学习的重要性。没有老师的学生固然会迷失方向；但仅仅依赖老师获取知识的学生，并没有真正在学习。" }
   ],
   "words": 279,
   "commentary": [
     "写作观点：远程教育和传统教育各有优势，应结合应用。第二段讲教师授课的优势；第三段讲远程教学的好处；第四段升华问题，不是哪一种更好，而是如何结合平衡。",
-    "本文最后一句为全文中心句，虽然表达的意思就是首段最后一句作者观点：there is value in both approaches. 但在该文最后提升为：Students without teachers will surely be lost; but students who simply rely on teachers for knowledge are not really learning. 没有老师的学生会迷失（远程教育）；但完全依靠老师来学知识不算真正的学习（传统授课式教育）。精辟而有哲理。相信雅思考官自然会写下 9 分，心中却打了 10 分。"
+    "本文最后一句为全文中心句，虽然表达的意思就是首段最后一句作者观点：there is value in both approaches. 但在该文最后提升为：Student without teachers will surely be lost; but students who simply rely on teachers for knowledge are not really learning. 没有老师的学生会迷失（远程教育）；但完全依靠老师来学知识不算真正的学习（传统授课式教育）。精辟而有哲理。相信雅思考官自然会写下 9 分，心中却打了 10 分。"
   ],
   "vocab": [
     { "w": "limitation", "ph": "/ˌlɪmɪˈteɪʃn/", "pos": "n.", "zh": "限制，局限性" },
@@ -36,7 +36,7 @@
   "sentences": [
     { "en": "Teachers not only can share knowledge, but they can assess, correct and motivate students.", "zh": "教师不仅能传授知识，还能评估、纠正并激励学生。" },
     { "en": "So while we should harness the potential of new technology that makes remote learning possible, we should not neglect the importance of traditional learning.", "zh": "因此，我们固然应当善用让远程学习成为可能的新技术的潜力，但也不应忽视传统学习的重要性。" },
-    { "en": "Students without teachers will surely be lost; but students who simply rely on teachers for knowledge are not really learning.", "zh": "没有老师的学生固然会迷失；但仅仅依赖老师获取知识的学生，并没有真正在学习。" }
+    { "en": "Student without teachers will surely be lost; but students who simply rely on teachers for knowledge are not really learning.", "zh": "没有老师的学生固然会迷失；但仅仅依赖老师获取知识的学生，并没有真正在学习。" }
   ],
   "sourcePages": "206-208"
 }
