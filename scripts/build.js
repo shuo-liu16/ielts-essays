@@ -42,6 +42,17 @@ function writeFile(rel, content) {
 
 /* ---------- 公共片段 ---------- */
 
+/* 话题主题色：白天用 color，夜间用提亮后的 colorDark（生成 CSS 变量，避免在 HTML 里写死） */
+let CATEGORIES = [];
+
+function themeVars() {
+  const light = CATEGORIES.map(c => `--k-${c.id}:${c.color}`).join(';');
+  const dark = CATEGORIES.map(c => `--k-${c.id}:${c.colorDark || c.color}`).join(';');
+  return `<style>:root{${light}}@media screen{:root[data-theme="dark"]{${dark}}}</style>`;
+}
+
+const catVar = id => `--c:var(--k-${id})`;
+
 function head({ title, desc, root, canonicalPath, extra = '' }) {
   return `<!DOCTYPE html>
 <html lang="zh-CN">
@@ -50,10 +61,13 @@ function head({ title, desc, root, canonicalPath, extra = '' }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
-<meta name="theme-color" content="#faf7f1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#faf7f0" id="themeColor">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:type" content="website">
+<script src="${root}assets/theme.js"></script>
+${themeVars()}
 <link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${root}assets/style.css">
 ${extra}</head>`;
@@ -73,6 +87,10 @@ function topbar(root, active = '') {
       ${link('index.html', '全部范文', 'home')}
       ${link('index.html#categories', '话题分类', 'cat')}
       ${link('index.html#progress', '学习进度', 'progress')}
+      <button class="theme-btn" type="button" data-theme-toggle aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">
+        <svg class="ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+        <svg class="ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.3M12 19.1v2.3M2.6 12h2.3M19.1 12h2.3M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></svg>
+      </button>
     </nav>
   </div>
 </header>`;
@@ -97,7 +115,7 @@ function essayCard(e, cat, root, read = false) {
   <a class="card-link" href="${root}essays/${e.slug}/">
     <div class="card-top">
       <span class="card-no">${pad2(e.id)}</span>
-      <span class="pill" style="--c:${cat.color}">${esc(cat.zh)}</span>
+      <span class="pill" style="${catVar(cat.id)}">${esc(cat.zh)}</span>
       <span class="card-flag" aria-hidden="true">已熟读</span>
     </div>
     <h3 class="card-title">${esc(e.title)}</h3>
@@ -120,14 +138,14 @@ function buildHome({ categories, essays }) {
 
   const chips = `<div class="chips" role="tablist" aria-label="按话题筛选">
     <button class="chip is-active" role="tab" aria-selected="true" data-filter="all">全部 <b>${essays.length}</b></button>
-    ${categories.map(c => `<button class="chip" role="tab" aria-selected="false" data-filter="${c.id}"><i style="--c:${c.color}"></i>${esc(c.zh)} <b>${counts[c.id]}</b></button>`).join('\n    ')}
+    ${categories.map(c => `<button class="chip" role="tab" aria-selected="false" data-filter="${c.id}"><i style="${catVar(c.id)}"></i>${esc(c.zh)} <b>${counts[c.id]}</b></button>`).join('\n    ')}
   </div>`;
 
   const catNav = `<section class="section" id="categories">
   <div class="wrap">
     <div class="sec-head"><h2>按话题分类</h2><p>六大话题域，覆盖雅思写作 Task 2 的核心题库</p></div>
     <div class="cat-grid">
-      ${categories.map(c => `<a class="cat-card" href="category/${c.id}/" style="--c:${c.color}">
+      ${categories.map(c => `<a class="cat-card" href="category/${c.id}/" style="${catVar(c.id)}">
         <span class="cat-en">${esc(c.en)}</span>
         <h3>${esc(c.zh)}</h3>
         <p>${esc(c.desc)}</p>
@@ -208,14 +226,14 @@ function buildCategory(cat, list, allCats, counts) {
   const root = '../../';
   const body = `${topbar(root, 'cat')}
 <main id="main">
-  <section class="cat-hero" style="--c:${cat.color}">
+  <section class="cat-hero" style="${catVar(cat.id)}">
     <div class="wrap">
       <nav class="crumbs" aria-label="面包屑"><a href="${root}index.html">首页</a><span>/</span><a href="${root}index.html#categories">话题分类</a><span>/</span><em>${esc(cat.zh)}</em></nav>
       <p class="eyebrow">${esc(cat.en)}</p>
       <h1>${esc(cat.zh)}<span class="cat-num">${counts[cat.id]} 篇</span></h1>
       <p class="cat-desc">${esc(cat.desc)}</p>
       <div class="chips cat-switch">
-        ${allCats.map(c => `<a class="chip${c.id === cat.id ? ' is-active' : ''}" href="${root}category/${c.id}/"><i style="--c:${c.color}"></i>${esc(c.zh)} <b>${counts[c.id]}</b></a>`).join('\n        ')}
+        ${allCats.map(c => `<a class="chip${c.id === cat.id ? ' is-active' : ''}" href="${root}category/${c.id}/"><i style="${catVar(c.id)}"></i>${esc(c.zh)} <b>${counts[c.id]}</b></a>`).join('\n        ')}
       </div>
     </div>
   </section>
@@ -284,9 +302,9 @@ function essayPage(e, cat, prev, next, siblings) {
       <a href="${root}category/${cat.id}/">${esc(cat.zh)}</a><span>/</span><em>${esc(e.title)}</em>
     </nav>
 
-    <header class="essay-head" style="--c:${cat.color}">
+    <header class="essay-head" style="${catVar(cat.id)}">
       <div class="essay-kicker">
-        <span class="pill" style="--c:${cat.color}">${esc(cat.zh)} · ${esc(cat.en)}</span>
+        <span class="pill" style="${catVar(cat.id)}">${esc(cat.zh)} · ${esc(cat.en)}</span>
         <span class="essay-index">No.${pad2(e.id)} / ${e.total || 33}</span>
       </div>
       <h1>${esc(e.title)}</h1>
@@ -436,6 +454,7 @@ function copyAssets() {
 
 function main() {
   const { categories, essays } = loadData();
+  CATEGORIES = categories;
   const catById = Object.fromEntries(categories.map(c => [c.id, c]));
   const counts = Object.fromEntries(categories.map(c => [c.id, essays.filter(e => e.category === c.id).length]));
 
