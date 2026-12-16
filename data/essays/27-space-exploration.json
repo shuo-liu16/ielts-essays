@@ -1,0 +1,45 @@
+{
+  "id": 27,
+  "slug": "space-exploration",
+  "category": "technology",
+  "title": "太空探索",
+  "question": "In the last century when a human astronaut first arrived on the Moon he said “it is a big step for mankind” but some people think it makes little difference to our daily life. To what extent do you agree or disagree?",
+  "questionZh": "上世纪人类宇航员首次登上月球时说“这是人类的一大步”，但有人认为这对我们的日常生活几乎没有什么影响。你在多大程度上同意或不同意？",
+  "paragraphs": [
+    { "en": "It is hard to believe it was less than half a century ago that mankind journeyed past the earth's atmosphere, into space and landed on that moon. Since that day, and leading up to the decision to try it, lots of money and energy has been spent on space exploration but the results, some say, have not been overly impressive. While it might seem like a waste of money, its value is perhaps greater than most realise.", "zh": "很难相信，人类穿越地球大气层、进入太空并登上月球，不过是不到半个世纪前的事。自那一天起——乃至从决定尝试的那一刻起——大量金钱与精力被投入到太空探索中，但有人说，成果并不算特别惊艳。这看似是在浪费金钱，它的价值却可能远超大多数人的认识。" },
+    { "en": "Firstly, we need to acknowledge that the technology developed to make space travel possible also trickles down into our daily lives. The technology in automobiles, airplanes, personal computers and even our clothes, all have been advanced because of money spent on the space programme.", "zh": "首先，我们必须承认，为让太空旅行成为可能而开发的技术，也会渗透到我们的日常生活中。汽车、飞机、个人电脑乃至我们衣服里的技术，都因为投入太空计划的资金而得到进步。" },
+    { "en": "A second, but often-overlooked point, is the symbolic importance of our going to the moon. Since that day we first stepped foot on the moon, humanity has been filled with the belief that anything is possible; that the only limits we have are the limits of our imagination. Surely the significance of such events cannot be overlooked.", "zh": "第二点常常被人忽视：登月的象征意义。自从我们第一次踏上月球的那一天起，人类心中就充满了“一切皆有可能”的信念——我们唯一的限制，就是想象力的限制。这样的事件意义重大，绝不能被忽视。" },
+    { "en": "It is understandable, however, how such programmes might seem like a waste of resources. For example, we have no shortage of sicknesses, wars and other social problems that have not been fixed, so why explore other worlds? But clearly we cannot wait until the world is “perfect” to push the limits.", "zh": "然而，这类计划看起来像是在浪费资源，也是可以理解的。例如，我们并不缺少疾病、战争和其他尚未解决的社会问题，那为何还要探索其他世界？但显然，我们不能等到世界变得“完美”才去挑战极限。" },
+    { "en": "To conclude, humanity should continue to explore and push itself, just so long as we do so within our means. While we should continue to make this world better, we should always look forward and challenge ourselves in new ways. Space travel is the ultimate challenge.", "zh": "总之，人类应当继续探索、不断突破自我，只要我们量力而行。我们固然应继续让这个世界变得更好，但也应始终向前看，以新的方式挑战自己。太空旅行就是终极的挑战。" }
+  ],
+  "words": 275,
+  "commentary": [
+    "写作线索：首段，宇宙探索有价值；第二段，促进科技发展，对日常生活有影响（有点儿空）；第三段，anything is possible 的精神代表（怎么像李宁广告）；第四段，让步；末段，总结。",
+    "这是一个较难的写作题目。我国的“神六”“神七”上天举世瞩目，但对老百姓的日常生活有什么影响呢？我很久以前读过宇宙学家霍金（Stephen Hawking）对宇宙探索意义的评价，极受震动，和大家分享：",
+    "“I believe that the long-term future of the human race must be in space. It will be difficult enough to avoid disaster on planet Earth in the next 100 years, let alone next thousand, or million. The human race should not have all its eggs in one basket, or on one planet. Let's hope we can avoid dropping the basket until we have spread the load.”",
+    "大意是：宇宙探索的意义在于，我们不应把全人类的命运放在地球这一个篮子里（不要把所有鸡蛋放在一个篮子里），地球早晚会消亡。让我们祈祷在找到其他篮子之前，地球这个篮子不会掉落地上。",
+    "宇宙探索，包含了对全人类命运的终极关爱。",
+    "我一直希望在一次真实的雅思考试中碰到这个写作题目，我的立场将会是：宇宙探索对我们当代人的日常生活确实影响甚微，但意义重大，一定要做。文章最后，我再引用霍大侠“对全人类命运如宇宙般的深沉关爱”的名言结尾。",
+    "一想到剑桥雅思考官看到一份中国人写的作文中，结尾引用了这句当代剑桥名人名言后可能的表情，我就忍不住地期盼下一次雅思考试，不相信镇不住你。"
+  ],
+  "vocab": [
+    { "w": "trickle", "ph": "/ˈtrɪkl/", "pos": "v.", "zh": "滴，淌，慢慢移动，缓慢前进" },
+    { "w": "overlook", "ph": "/ˌəʊvəˈlʊk/", "pos": "vt.", "zh": "忽视" },
+    { "w": "humanity", "ph": "/hjuːˈmænəti/", "pos": "n.", "zh": "人类" },
+    { "w": "imagination", "ph": "/ɪˌmædʒɪˈneɪʃn/", "pos": "n.", "zh": "想象力" },
+    { "w": "ultimate", "ph": "/ˈʌltɪmət/", "pos": "adj.", "zh": "最后的，最终的" },
+    { "w": "challenge", "ph": "/ˈtʃælɪndʒ/", "pos": "n.", "zh": "挑战" },
+    { "w": "a waste of money", "zh": "浪费金钱" },
+    { "w": "a waste of resources", "zh": "浪费资源" },
+    { "w": "be filled with", "zh": "充满了" },
+    { "w": "have no shortage of", "zh": "不缺少" },
+    { "w": "push the limits", "zh": "挑战极限" },
+    { "w": "look forward", "zh": "向前看" }
+  ],
+  "sentences": [
+    { "en": "While it might seem like a waste of money, its value is perhaps greater than most realise.", "zh": "这看似是在浪费金钱，它的价值却可能远超大多数人的认识。" },
+    { "en": "Since that day we first stepped foot on the moon, humanity has been filled with the belief that anything is possible; that the only limits we have are the limits of our imagination.", "zh": "自从我们第一次踏上月球的那一天起，人类心中就充满了“一切皆有可能”的信念——我们唯一的限制，就是想象力的限制。" },
+    { "en": "But clearly we cannot wait until the world is “perfect” to push the limits.", "zh": "但显然，我们不能等到世界变得“完美”才去挑战极限。" }
+  ],
+  "sourcePages": "264-266"
+}

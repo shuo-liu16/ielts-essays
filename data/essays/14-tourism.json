@@ -1,0 +1,48 @@
+{
+  "id": 14,
+  "slug": "tourism",
+  "category": "culture",
+  "title": "旅游发展",
+  "question": "International travel is becoming cheaper, and countries are opening their doors to more and more tourists. Do the advantages of increased tourism outweigh its disadvantages?",
+  "questionZh": "国际旅行越来越便宜，各国也向越来越多的游客敞开大门。旅游增长带来的好处是否大于坏处？",
+  "paragraphs": [
+    { "en": "Air travel combined with early retirement and people with money to spend has meant that more and more people can travel the world. Some countries, especially those with famous historical sights and beautiful natural scenery try to attract this large market. While there are some problems that can be caused with all this travel, generally it is a positive thing.", "zh": "航空出行，加上提前退休和有钱可花的人群，意味着越来越多的人能够环游世界。一些国家，尤其是那些拥有著名历史名胜与美丽自然风光的国家，都在努力吸引这一庞大市场。尽管这么多旅行会带来一些问题，但总体而言它是件好事。" },
+    { "en": "Firstly, consider that all these tourists mean money that governments are eager to tap into. For many countries, tourism is a big part of GDP and without it their economies would suffer. Foreign tourists bring important dollars to the service industry and lots of small shops and vendors.", "zh": "首先，想想所有这些游客都意味着政府渴望开发的收入。对许多国家来说，旅游业是 GDP 的重要组成部分，没有它，经济就会受损。外国游客为服务业以及众多小商铺和小贩带来宝贵的外汇收入。" },
+    { "en": "Secondly, by encouraging tourism governments are promoting their cities and countries. In my country, China, for example, increased tourism and hosting the Olympics has changed people's perception of our country. At the same time, tourism allows local people to gain exposure to people from other countries, which is also a good thing.", "zh": "其次，政府鼓励旅游业，也是在推广自己的城市与国家。以我的祖国中国为例，旅游业的增长与举办奥运会改变了人们对我国的看法。同时，旅游业让当地人有机会接触来自其他国家的人，这也是件好事。" },
+    { "en": "Of course it is not always a perfect picture. Not all tourists have a good attitude and manners. And in some cases they may even have a negative influence on the local population. But these situations are not so common, and embassies can create tough guidelines for getting a visa. This seems like a reasonable compromise.", "zh": "当然，这并非总是一幅完美的图景。并非所有游客都态度友善、举止得体。在某些情况下，他们甚至可能对当地居民产生负面影响。但这类情况并不常见，而且大使馆可以制定严格的签证审批标准。这似乎是一个合理的折中办法。" },
+    { "en": "To conclude, international travel is a great thing, but it is a privilege that should not be abused. Governments should encourage it, but also put in place measures to keep dangerous people away. This will result in a win-win situation for everyone.", "zh": "总之，国际旅行是件大好事，但它是一种不应被滥用的特权。政府应当鼓励它，同时也应采取措施把危险人物挡在门外。这将为所有人带来双赢的局面。" }
+  ],
+  "words": 258,
+  "commentary": [
+    "写作线索：首段，国际旅游利大于弊；第二段，刺激本国经济；第三段，加深双方了解；第四段，不利之处；末段，总结。",
+    "本文我们看到加汉老师是以一位中国学生的口吻写出来。他曾告诉我他的中文名字有两个含义：加拿大的男子汉；加入汉族。",
+    "第四段的观点比较抽象，其实针对国际旅游的弊端，我们可以谈对旅游资源的过度开发；旅游景点的环保压力；对当地居民生活方式的影响；经济过度依赖于旅游业的后果等。",
+    "如果我写这篇文章，国际旅游的好处第一条我就说：“许多人类的文明古迹虽然是某个国家拥有的，其实也是全人类的财富。比如长城、金字塔。应该让全世界的人去参观、欣赏和尊重。”先上升到一个全人类的高度，凸显大气。大部分考生不是写不出来，主要是想不到。思想有多高，作为分数就有多高。"
+  ],
+  "vocab": [
+    { "w": "retirement", "ph": "/rɪˈtaɪəmənt/", "pos": "n.", "zh": "退休" },
+    { "w": "tourism", "ph": "/ˈtʊərɪzəm/", "pos": "n.", "zh": "旅游业" },
+    { "w": "vendor", "ph": "/ˈvendə(r)/", "pos": "n.", "zh": "卖主，小贩" },
+    { "w": "promote", "ph": "/prəˈməʊt/", "pos": "vt.", "zh": "促进，推广" },
+    { "w": "host", "ph": "/həʊst/", "pos": "vt.", "zh": "主办" },
+    { "w": "perception", "ph": "/pəˈsepʃn/", "pos": "n.", "zh": "观念，理解" },
+    { "w": "embassy", "ph": "/ˈembəsi/", "pos": "n.", "zh": "大使馆" },
+    { "w": "guideline", "ph": "/ˈɡaɪdlaɪn/", "pos": "n.", "zh": "指导方针" },
+    { "w": "compromise", "ph": "/ˈkɒmprəmaɪz/", "pos": "n.", "zh": "妥协，折中" },
+    { "w": "privilege", "ph": "/ˈprɪvəlɪdʒ/", "pos": "n.", "zh": "特权" },
+    { "w": "abuse", "ph": "/əˈbjuːz/", "pos": "v.", "zh": "滥用" },
+    { "w": "famous historical sights", "zh": "历史名胜" },
+    { "w": "beautiful natural scenery", "zh": "美丽的自然风光" },
+    { "w": "be eager to", "zh": "渴望" },
+    { "w": "tap into", "zh": "利用" },
+    { "w": "in some cases", "zh": "在有些情况下" },
+    { "w": "have a negative influence on", "zh": "对……有负面影响" },
+    { "w": "win-win situation", "zh": "双赢局面" }
+  ],
+  "sentences": [
+    { "en": "Some countries, especially those with famous historical sights and beautiful natural scenery try to attract this large market.", "zh": "一些国家，尤其是那些拥有著名历史名胜与美丽自然风光的国家，都在努力吸引这一庞大市场。" },
+    { "en": "Secondly, by encouraging tourism governments are promoting their cities and countries.", "zh": "其次，政府鼓励旅游业，也是在推广自己的城市与国家。" },
+    { "en": "This will result in a win-win situation for everyone.", "zh": "这将为所有人带来双赢的局面。" }
+  ],
+  "sourcePages": "235-237"
+}

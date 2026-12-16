@@ -1,0 +1,45 @@
+{
+  "id": 30,
+  "slug": "road-funding",
+  "category": "government",
+  "title": "交通问题",
+  "question": "As the number of cars increases, more money has to be spent on road systems. Some people think the government should pay for this. Others, however, think that the user should pay for the cost. Discuss both views and give your own opinion.",
+  "questionZh": "随着汽车数量增加，道路系统需要投入更多资金。有人认为政府应当为此买单，也有人认为使用者应当承担费用。请讨论双方观点并给出你自己的看法。",
+  "paragraphs": [
+    { "en": "Urbanisation is a global trend, but as more people move to cities greater demands are placed on infrastructure. An obvious example of the challenges posed by ever-expanding cities is the demand placed on road systems. While it is debatable who should pay for all of this, I believe that the government should shoulder most of the cost.", "zh": "城市化是一个全球趋势，但随着更多人迁入城市，基础设施承受着更大的需求。不断扩张的城市所带来的挑战，一个明显的例子就是道路系统面临的需求。虽然由谁来承担这一切费用尚有争议，但我认为政府应当肩负起大部分成本。" },
+    { "en": "To begin, when we talk about using “government money” to pay for something, it is important to remember where that money comes from. Governments pay for infrastructure projects with public money that comes mostly from tax dollars that we all contribute, so government money is really our money.", "zh": "首先，当我们谈论用“政府的钱”来支付某项开支时，重要的是要记住这笔钱从何而来。政府用于基础设施项目的公共资金，主要来自我们所有人缴纳的税款，所以政府的钱其实就是我们自己的钱。" },
+    { "en": "In addition, governments also have a responsibility to plan, build and maintain city infrastructure. They are elected or appointed to work for the public good. And by creating more efficient roads, they will be encouraging investment and trade in their cities, which in the long-term, will bring in capital as well as increase the profile of their city.", "zh": "此外，政府也有责任规划、建设和维护城市基础设施。他们经选举或任命，是为公众利益而工作。而且，通过建设更高效的道路，他们将鼓励对城市的投资与贸易，从长远看，这将带来资本，并提升城市的形象。" },
+    { "en": "To consider it from another angle, however, a pay-for-use system is not entirely unreasonable. Not everyone uses roads, so why should the burden be shared equally? And some would also say that by placing the cost on drivers directly, government could essentially encourage public transport alternatives. But such arguments seem less than convincing and would be hard to carry out.", "zh": "然而，从另一个角度考虑，付费使用制度并非完全没有道理。并非每个人都使用道路，那为什么负担要平均分摊？还有人会说，把成本直接加在司机身上，政府实质上就能鼓励人们选择公共交通替代方式。但这些观点似乎缺乏说服力，也难以实施。" },
+    { "en": "In the end, only government has the means to finance and implement a public roads system, which is done with taxpayer money anyhow. Moreover, by forcing government to work within a budget, we can ensure more efficient city planning and encourage green alternatives so that our cities do not end up being one big freeway.", "zh": "归根结底，只有政府有财力去资助和实施公共道路系统，而且这本来用的就是纳税人的钱。此外，迫使政府在预算范围内运作，可以确保更高效的城市规划，并鼓励绿色替代方案，从而使我们的城市不至于变成一条巨大的高速公路。" }
+  ],
+  "words": 277,
+  "commentary": [
+    "写作线索：首段，政府买单；第二段，政府的钱就是公民的钱；第三段，修建公路等基建设施是政府的责任；第四段，让步；末段，总结。",
+    "第四段让步后的驳斥很泛泛，不够有力。这些句子就成了模板句子，当考生实在没有观点时可以写。比如：To consider it from another angle, however, sth. is not entirely unreasonable.（从另外一个角度考虑，反方观点并不是完全没有道理）But such arguments seem less than convincing and would be hard to carry out.（但是那种观点是没有什么说服力的，并很难实施。）"
+  ],
+  "vocab": [
+    { "w": "urbanisation", "ph": "/ˌɜːbənaɪˈzeɪʃn/", "pos": "n.", "zh": "城市化" },
+    { "w": "infrastructure", "ph": "/ˈɪnfrəstrʌktʃə(r)/", "pos": "n.", "zh": "基础设施" },
+    { "w": "ever-expanding", "ph": "/ˌevər ɪkˈspændɪŋ/", "pos": "adj.", "zh": "不断扩张的" },
+    { "w": "debatable", "ph": "/dɪˈbeɪtəbl/", "pos": "adj.", "zh": "可争议的" },
+    { "w": "shoulder", "ph": "/ˈʃəʊldə(r)/", "pos": "vt.", "zh": "肩负" },
+    { "w": "elect", "ph": "/ɪˈlekt/", "pos": "vt.", "zh": "选举" },
+    { "w": "profile", "ph": "/ˈprəʊfaɪl/", "pos": "n.", "zh": "形象" },
+    { "w": "finance", "ph": "/ˈfaɪnæns/", "pos": "vt.", "zh": "供给……经费" },
+    { "w": "implement", "ph": "/ˈɪmplɪment/", "pos": "vt.", "zh": "执行，实施" },
+    { "w": "budget", "ph": "/ˈbʌdʒɪt/", "pos": "n.", "zh": "预算" },
+    { "w": "freeway", "ph": "/ˈfriːweɪ/", "pos": "n.", "zh": "高速公路" },
+    { "w": "pay for...", "zh": "为……付账" },
+    { "w": "have a responsibility to", "zh": "有责任去……" },
+    { "w": "for the public good", "zh": "为了公众利益" },
+    { "w": "bring in", "zh": "挣得" },
+    { "w": "have the means to", "zh": "有手段去……" },
+    { "w": "force sb. to do sth.", "zh": "强迫某人做某事" }
+  ],
+  "sentences": [
+    { "en": "In addition, governments also have a responsibility to plan, build and maintain city infrastructure.", "zh": "此外，政府也有责任规划、建设和维护城市基础设施。" },
+    { "en": "But such arguments seem less than convincing and would be hard to carry out.", "zh": "但这些观点似乎缺乏说服力，也难以实施。" },
+    { "en": "Moreover, by forcing government to work within a budget, we can ensure more efficient city planning and encourage green alternatives so that our cities do not end up being one big freeway.", "zh": "此外，迫使政府在预算范围内运作，可以确保更高效的城市规划，并鼓励绿色替代方案，从而使我们的城市不至于变成一条巨大的高速公路。" }
+  ],
+  "sourcePages": "270-272"
+}

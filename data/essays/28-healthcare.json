@@ -1,0 +1,44 @@
+{
+  "id": 28,
+  "slug": "healthcare",
+  "category": "government",
+  "title": "健康医疗",
+  "question": "Some people think that good health is essential to every person, so medical services should not be run by profit-making companies. Do the disadvantages of private health care outweigh the advantages?",
+  "questionZh": "有人认为健康对每个人都至关重要，因此医疗服务不应由营利性公司经营。私立医疗的弊端是否大于其好处？",
+  "paragraphs": [
+    { "en": "It is said that human beings are the only animal that is aware it will one day die. Given such knowledge, we are in a unique position to decide how we live, which in turn affects how long we live. But when we do get sick, should we be in the hands of for-profit companies or government? I think ideally it should be some combination of both.", "zh": "据说人类是唯一意识到自己终将一死的动物。既然拥有这样的认知，我们便处于一种独特的位置，可以决定如何生活，而这反过来又影响我们能活多久。但当我们真的生病时，我们该把自己交到营利性公司手中，还是政府手中？我认为理想的状态应当是两者的某种结合。" },
+    { "en": "For-profit insurance companies have pros and cons. On the one hand, because they want to make money, they might not agree to all the expensive treatments a sick person wants and needs. On the other hand, individuals will be motivated to stay healthy and take care of themselves so they do not have to pay such high insurance rates.", "zh": "营利性保险公司有利也有弊。一方面，因为想赚钱，它们可能不会同意病人想要和需要的所有昂贵治疗。另一方面，个人会受到激励去保持健康、照顾好自己，从而不必支付如此高的保险费。" },
+    { "en": "Government-run healthcare is also a mixed bag. One advantage is that it ensures all people, regardless of income, have at least some basic medical coverage. The disadvantage, though, is that individuals have no incentive to take good care of their health. After all, if they eat poorly or smoke and get sick, it is not they that have to pay for it.", "zh": "政府运营的医疗同样是个混合体。其优点之一是，它确保所有人无论收入高低，都至少享有某些基本医疗保障。然而缺点在于，个人没有动力去好好照顾自己的健康。毕竟，如果他们饮食糟糕或吸烟而生病，为此买单的并不是他们自己。" },
+    { "en": "Clearly the ideal choice would be a combination of both private and public health insurance. This way everyone can have basic coverage, but if people have the resources to buy private insurance they are free to do so and it does not place too big a burden on government.", "zh": "显然，理想的选择应是私立与公立医疗保险的结合。这样人人都能拥有基本保障，而有能力的人可以自由购买私人保险，这也不会给政府造成过大的负担。" },
+    { "en": "So by combining the benefits of both systems we can achieve health care that is complete and fair. This is important because in any society both the government and the individual have responsibilities. When it comes to health, we all have a part to play.", "zh": "因此，结合两种制度的优点，我们就能实现完整而公平的医疗。这一点很重要，因为在任何社会中，政府和个人都负有责任。在健康这件事上，我们每个人都要发挥作用。" }
+  ],
+  "words": 281,
+  "commentary": [
+    "写作线索：首段，要结合；第二段，营利性医疗机构的利弊；第三段，政府医疗保险的利弊；第四段，结合最好；末段，总结。",
+    "本文写作话题比较深。公民的医疗问题是全世界各国政府面临的难题，牵扯到政治、经济等各方面因素和各种利益机构的博弈。如在美国，奥巴马执政后推出的医改也遇到各种反对的声音。这一话题相信雅思考官也想不明白，所以作为考生，也只需提一提表面原因即可。比如：政府营运的效率问题；营利机构营运的社会责任缺失；忽视穷人就医等问题。"
+  ],
+  "vocab": [
+    { "w": "aware", "ph": "/əˈweə(r)/", "pos": "adj.", "zh": "知道的，明白的，意识到的" },
+    { "w": "ideally", "ph": "/aɪˈdiːəli/", "pos": "adv.", "zh": "理想地，完美地" },
+    { "w": "insurance", "ph": "/ɪnˈʃʊərəns/", "pos": "n.", "zh": "保险，保险业，保险费" },
+    { "w": "motivate", "ph": "/ˈməʊtɪveɪt/", "pos": "v.", "zh": "激发，推动" },
+    { "w": "coverage", "ph": "/ˈkʌvərɪdʒ/", "pos": "n.", "zh": "保险范围" },
+    { "w": "incentive", "ph": "/ɪnˈsentɪv/", "pos": "n.", "zh": "动机" },
+    { "w": "burden", "ph": "/ˈbɜːdn/", "pos": "n.", "zh": "负担" },
+    { "w": "in turn", "zh": "反过来，接下来" },
+    { "w": "in the hands of", "zh": "在……掌握中，交托给" },
+    { "w": "stay healthy", "zh": "保持健康" },
+    { "w": "take care of", "zh": "照料" },
+    { "w": "a mixed bag", "zh": "大杂烩" },
+    { "w": "regardless of", "zh": "不论" },
+    { "w": "at least", "zh": "至少" },
+    { "w": "place a burden on", "zh": "对……造成负担" },
+    { "w": "have a part to play = play a part", "zh": "扮演一个角色，起到一定作用" }
+  ],
+  "sentences": [
+    { "en": "Given such knowledge, we are in a unique position to decide how we live, which in turn affects how long we live.", "zh": "既然拥有这样的认知，我们便处于一种独特的位置，可以决定如何生活，而这反过来又影响我们能活多久。" },
+    { "en": "One advantage is that it ensures all people, regardless of income, have at least some basic medical coverage.", "zh": "其优点之一是，它确保所有人无论收入高低，都至少享有某些基本医疗保障。" },
+    { "en": "So by combining the benefits of both systems we can achieve health care that is complete and fair.", "zh": "因此，结合两种制度的优点，我们就能实现完整而公平的医疗。" }
+  ],
+  "sourcePages": "266-268"
+}

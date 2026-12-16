@@ -1,0 +1,8 @@
+[
+  { "id": "education", "zh": "教育类", "en": "EDUCATION", "desc": "大学的目的、教学方法、课程内容与就业准备——雅思写作最高频的话题域。", "color": "#2f6f5e" },
+  { "id": "society", "zh": "社会类", "en": "SOCIETY", "desc": "老龄化、妇女与儿童、家庭分工、经济发展、媒体与犯罪，考察你对社会运转的理解。", "color": "#b4532a" },
+  { "id": "culture", "zh": "文化 / 生活方式", "en": "CULTURE / LIFESTYLE", "desc": "多元文化、旅游、语言、饮食、建筑、时尚与幸福观——生活方式类话题的主战场。", "color": "#7a4b8f" },
+  { "id": "environment", "zh": "环境类", "en": "ENVIRONMENT", "desc": "个人与政府的环保责任、燃油价格、航空减排与动物保护。", "color": "#3b7a3f" },
+  { "id": "technology", "zh": "技术类", "en": "TECHNOLOGY", "desc": "网络生活、虚拟与现实、手机利弊与太空探索。", "color": "#2b5f9e" },
+  { "id": "government", "zh": "政府类", "en": "GOVERNMENT", "desc": "医疗、住房、交通、公共开支、国防与国际援助——政府应该把钱花在哪。", "color": "#9a3b4a" }
+]

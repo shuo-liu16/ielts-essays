@@ -1,0 +1,42 @@
+{
+  "id": 31,
+  "slug": "public-spending",
+  "category": "government",
+  "title": "资源分配",
+  "question": "Some people said the government should not spend money on building theaters and sports stadiums. Instead, it should spend more money on medical care and education. Do you agree or disagree?",
+  "questionZh": "有人说政府不应把钱花在修建剧院和体育场馆上，而应把更多资金投入医疗和教育。你同意还是不同意？",
+  "paragraphs": [
+    { "en": "Every government faces a similar dilemma: how should it use its limited resources in the best way. Some people think that large buildings and stadiums are perhaps a waste of money, and that it should be used for more practical things. While every country's situation varies, generally countries should invest more in things like education and less on eye-catching landmarks.", "zh": "每个政府都面临类似的进退两难：应当如何以最好的方式使用有限的资源。有人认为大型建筑和体育场馆或许是浪费钱财，这些钱应当用于更实际的事情。尽管各国情况不尽相同，但总体而言，国家应更多投资于教育等领域，少花在引人注目的地标建筑上。" },
+    { "en": "Take the Olympics for example. Of course they were a great success and gave a good impression, but after they were finished those expensive buildings just sat there, empty, after huge amounts of money were spent to build them. If we build amazing buildings but only use them once in a while, what is the point?", "zh": "以奥运会为例。它当然取得了巨大成功，也留下了良好印象，但在花费巨资建成之后，那些昂贵的场馆只是空荡荡地闲置在那里。如果我们建造了令人惊叹的建筑，却只是偶尔用一用，那又有什么意义？" },
+    { "en": "Also consider that theaters and sports stadiums are “wants” and not “needs.” Sure, everyone likes to relax and have some fun, but money should only be spent on these things after the more basic and fundamental needs of a society have been met. And when we do build such facilities, we do not have to be overly extravagant—it just is not a necessity.", "zh": "还要想到，剧院和体育场馆是“想要”而非“必需”。当然，人人都喜欢放松、找点乐子，但只有在社会更基本、更根本的需求得到满足之后，钱才应当花在这些东西上。而且即便真的建造这类设施，也不必过于奢华——它们并非必需品。" },
+    { "en": "Medical care and education, however, are incredibly important to any society. Everyone deserves to be healthy and have access to qualified doctors in order to feel safe and secure. Education allows people to work hard, save money, raise families and achieve their dreams. It is a basic need in modern society; to be educated is to be able to contribute and lead a good life.", "zh": "然而，医疗与教育对任何社会都极其重要。每个人都理应健康，能够获得合格医生的诊治，从而感到安全与安心。教育让人们能够努力工作、攒钱、养家并实现梦想。它是现代社会的一项基本需求；接受教育，就意味着能够做出贡献、过上好生活。" },
+    { "en": "So finally, governments must separate “needs” from “wants” and state of the art sports facilities are certainly wants, not needs. All societies must make education and medical care a priority because they are the foundation for a good life. If these needs are met, we can then consider other things.", "zh": "所以最后，政府必须把“必需”与“想要”区分开来，而最先进的体育设施无疑属于“想要”，而非“必需”。所有社会都必须把教育和医疗放在优先位置，因为它们是美好生活的基础。只有这些需求得到满足，我们才能再去考虑其他事情。" }
+  ],
+  "words": 294,
+  "commentary": [
+    "写作线索：首段，首先保证教育等基础投资；第二段，奥运场馆可能浪费；第三段，体育场馆和剧场不是必需品；第四段，教育和医疗是必需的；末段，总结，资源投入要有先后。",
+    "本文洞察了政府投资的分类，精辟总结为“wants”（想做的）和“needs”（必须做的），从而水到渠成得出结论，政府投资顺序应优先教育（education）和医疗（medical care），用质朴的语言道出了医疗和教育的重要性，值得考生背诵、模仿。"
+  ],
+  "vocab": [
+    { "w": "similar", "ph": "/ˈsɪmələ(r)/", "pos": "adj.", "zh": "相似的" },
+    { "w": "dilemma", "ph": "/dɪˈlemə/", "pos": "n.", "zh": "进退两难的局面" },
+    { "w": "eye-catching", "ph": "/ˈaɪ kætʃɪŋ/", "pos": "adj.", "zh": "引人注目的" },
+    { "w": "landmark", "ph": "/ˈlændmɑːk/", "pos": "n.", "zh": "地标建筑，里程碑" },
+    { "w": "extravagant", "ph": "/ɪkˈstrævəɡənt/", "pos": "adj.", "zh": "奢侈的，浪费的" },
+    { "w": "incredibly", "ph": "/ɪnˈkredəbli/", "pos": "adv.", "zh": "难以置信地，不可思议地" },
+    { "w": "secure", "ph": "/sɪˈkjʊə(r)/", "pos": "adj.", "zh": "安全的" },
+    { "w": "in the best way", "zh": "最好的方法" },
+    { "w": "once in a while", "zh": "偶尔" },
+    { "w": "meet needs", "zh": "满足需求" },
+    { "w": "have access to", "zh": "能接触到，能获得" },
+    { "w": "lead a good life", "zh": "过好的生活" },
+    { "w": "separate... from...", "zh": "把……和……区分开" },
+    { "w": "state of the art", "zh": "使用最先进技术的，达到最高水准的" }
+  ],
+  "sentences": [
+    { "en": "Sure, everyone likes to relax and have some fun, but money should only be spent on these things after the more basic and fundamental needs of a society have been met.", "zh": "当然，人人都喜欢放松、找点乐子，但只有在社会更基本、更根本的需求得到满足之后，钱才应当花在这些东西上。" },
+    { "en": "Everyone deserves to be healthy and have access to qualified doctors in order to feel safe and secure.", "zh": "每个人都理应健康，能够获得合格医生的诊治，从而感到安全与安心。" },
+    { "en": "Education allows people to work hard, save money, raise families and achieve their dreams.", "zh": "教育让人们能够努力工作、攒钱、养家并实现梦想。" }
+  ],
+  "sourcePages": "273-275"
+}

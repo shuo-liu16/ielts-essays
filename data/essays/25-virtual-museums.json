@@ -1,0 +1,42 @@
+{
+  "id": 25,
+  "slug": "virtual-museums",
+  "category": "technology",
+  "title": "网络现实",
+  "question": "Public museums and art galleries are not needed because people can see historical objects and artistic works by using computers. To what extent do you agree or disagree?",
+  "questionZh": "公共博物馆和美术馆已无必要，因为人们可以通过电脑观看历史文物和艺术作品。你在多大程度上同意或不同意？",
+  "paragraphs": [
+    { "en": "We live in a world where we can get information at the click of a mouse. Compared to even a decade ago, the Internet has allowed us to see and do more without ever leaving our desk. But when it comes to viewing objects of art and other items, is it the same as visiting them in person? Clearly I think that there is a difference between something real and virtual.", "zh": "我们生活在一个点击鼠标就能获取信息的世界。即便与十年前相比，互联网也让我们足不出桌就能看到更多、做更多。但说到观赏艺术品和其他物件，这和亲自去看是一回事吗？显然，我认为真实与虚拟之间存在着差别。" },
+    { "en": "First of all, begin by remembering a trip you made to a museum or historical relic. Surely much of what makes your memory great is not just seeing the object, but all of the other senses that you used as well: the smell, the atmosphere, the other people admiring it. These are only possible when viewing something in person.", "zh": "首先，不妨回想一次你参观博物馆或历史遗迹的经历。让你的记忆变得美好的，肯定不只是看到那件物品本身，还包括你调动的其他所有感官：气味、氛围、其他欣赏它的人。这些只有亲自观看时才可能获得。" },
+    { "en": "Secondly, seeing something in person allows you to notice details that you might otherwise miss. For example, when I saw the pyramids in person, I was amazed at how uneven they were up close, and how large. When I had seen them before online, I had no concept of these details.", "zh": "其次，亲眼观看能让你注意到那些原本可能错过的细节。例如，当我亲眼看到金字塔时，我惊讶于它们近看竟如此凹凸不平、如此巨大。而此前在网上看到它们时，我对这些细节毫无概念。" },
+    { "en": "Of course the Internet can still be a useful visual tool. Before a person goes on a trip, for example, they can research the place they are visiting along with historical items. That way when they arrive, they can have a better idea of what to expect. But under no circumstances should we think that viewing something online is the same as in person.", "zh": "当然，互联网仍然可以是一个有用的视觉工具。例如，在出行之前，人们可以查阅将要去的地方及相关历史文物。这样抵达时，他们就能对所见之物有更好的预期。但在任何情况下，我们都不应认为在线观看与亲临其境是一回事。" },
+    { "en": "To conclude, I feel that a virtual, online world should complement but not replace the real one. We all need to get out of our homes and go places to see things, because it is the overall experience and journey that makes it memorable and meaningful.", "zh": "总之，我认为虚拟的网络世界应当补充而非取代真实世界。我们都需要走出家门、去各处看看，因为正是整体的体验与旅程，让这件事变得难忘而有意义。" }
+  ],
+  "words": 291,
+  "commentary": [
+    "写作线索：首段，驳斥题目观点；第二段，亲身感受不同；第三段，可以注意到细节；第四段，让步，网络也有优势；末段，总结。",
+    "博物馆一词来源于艺术之神 Muse（有兴趣可参考我的得意之作《英文字根词源精讲》），博物馆最早也源于希腊。现在居然有观点说因为网上可以看，所以用以收藏（collection）、保存（preservation）、研究（research）、展示（exhibition）和交流（communication）艺术品的博物馆不需要了，大谬。展示只是博物馆其中一个功能而已。考生可以从这一思路上拓展。"
+  ],
+  "vocab": [
+    { "w": "relic", "ph": "/ˈrelɪk/", "pos": "n.", "zh": "遗物，遗迹" },
+    { "w": "atmosphere", "ph": "/ˈætməsfɪə(r)/", "pos": "n.", "zh": "氛围" },
+    { "w": "otherwise", "ph": "/ˈʌðəwaɪz/", "pos": "adv.", "zh": "否则，不然，在另外的情况下" },
+    { "w": "visual", "ph": "/ˈvɪʒuəl/", "pos": "adj.", "zh": "看的，视觉的" },
+    { "w": "complement", "ph": "/ˈkɒmplɪment/", "pos": "vt.", "zh": "补充，补足" },
+    { "w": "journey", "ph": "/ˈdʒɜːni/", "pos": "n.", "zh": "旅行，旅程" },
+    { "w": "memorable", "ph": "/ˈmemərəbl/", "pos": "adj.", "zh": "值得纪念的，难忘的" },
+    { "w": "meaningful", "ph": "/ˈmiːnɪŋfl/", "pos": "adj.", "zh": "意味深长的，很有意义的" },
+    { "w": "the same as", "zh": "与……一样" },
+    { "w": "a difference between something real and virtual", "zh": "现实和幻想的差距" },
+    { "w": "make a trip to", "zh": "去……旅行" },
+    { "w": "be amazed at = be surprised at", "zh": "吃惊于" },
+    { "w": "have a better idea of", "zh": "有更好的了解" },
+    { "w": "under no circumstances", "zh": "绝不，在任何情况下……也不" }
+  ],
+  "sentences": [
+    { "en": "Compared to even a decade ago, the Internet has allowed us to see and do more without ever leaving our desk.", "zh": "即便与十年前相比，互联网也让我们足不出桌就能看到更多、做更多。" },
+    { "en": "But under no circumstances should we think that viewing something online is the same as in person.", "zh": "但在任何情况下，我们都不应认为在线观看与亲临其境是一回事。" },
+    { "en": "We all need to get out of our homes and go places to see things, because it is the overall experience and journey that makes it memorable and meaningful.", "zh": "我们都需要走出家门、去各处看看，因为正是整体的体验与旅程，让这件事变得难忘而有意义。" }
+  ],
+  "sourcePages": "259-261"
+}

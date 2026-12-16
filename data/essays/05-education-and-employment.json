@@ -1,0 +1,44 @@
+{
+  "id": 5,
+  "slug": "education-and-employment",
+  "category": "education",
+  "title": "教育、就业",
+  "question": "In countries where there is a high rate of unemployment, most students should be offered only primary education. There is no point in offering secondary education to those who have no hope of finding a job. To what extent do you agree or disagree with this statement?",
+  "questionZh": "在失业率高的国家，大多数学生只应接受小学教育；对那些没有希望找到工作的人来说，提供中学教育毫无意义。你在多大程度上同意或不同意这一说法？",
+  "paragraphs": [
+    { "en": "While access to education should be universal and affordable, the reality is that it often is out of reach for many. High unemployment in some countries or regions may even make some feel that it is a waste of time. While situations and circumstances may vary, in general we should do our part to make sure that as many people finish high school and university as possible.", "zh": "受教育的机会理应普遍且负担得起，但现实是，许多人往往够不着它。某些国家或地区的高失业率甚至会让一些人觉得读书是浪费时间。尽管情况与境遇各有不同，但总的来说，我们应当尽好自己的职责，确保尽可能多的人读完高中和大学。" },
+    { "en": "First, we must consider the economics of a proper education. With limited education one can perhaps find odd jobs at an earlier age, but their long-term income and opportunities will be limited. Compare that with someone who completes school. While graduates may have trouble finding work at first, once they do, they have a better chance of keeping their jobs and earning more in the future and thus have a better quality of life.", "zh": "首先，我们必须从经济角度考量适当的教育。受教育有限的人或许能更早找到些零工，但他们的长期收入与发展机会都会受限。与之相比，完成学业的人又如何？毕业生起初可能找工作不易，可一旦找到，他们更有机会保住工作、未来挣得更多，从而拥有更好的生活质量。" },
+    { "en": "Secondly, educated people do a lot to create jobs. Most entrepreneurs and businessmen, people who create employment, themselves received education. These are the people who create growth and opportunity in a society; conversely, those without education can only struggle to look after themselves.", "zh": "其次，受过教育的人对创造就业贡献良多。大多数企业家和商人——那些创造就业岗位的人——本身都受过教育。正是这些人在社会中创造增长与机会；相反，没有受过教育的人只能艰难地养活自己。" },
+    { "en": "Some would say that by not investing in secondary education when the outlook is bad, governments can save money. This may be true in the short term but it leaves the long-term problem of an undereducated and underdeveloped society. Surely this is not a responsible solution.", "zh": "有人会说，当前景不佳时，政府不投资中学教育就能省钱。这在短期内或许属实，却会留下受教育不足、发展不足的社会这一长期问题。这显然不是一个负责任的解决方案。" },
+    { "en": "In the final analysis, it often takes short-term sacrifice and investment to achieve long term prosperity. Governments must not take shortcuts when it comes to ensuring everyone receives a proper secondary education. This is the surest way to create a better future for everyone.", "zh": "归根结底，要实现长期繁荣，往往需要短期的牺牲与投入。在确保每个人都接受适当的中等教育这件事上，政府绝不能走捷径。这是为所有人创造更美好未来最可靠的途径。" }
+  ],
+  "words": 274,
+  "commentary": [
+    "写作观点：当然要让大家接受中学或大学教育了。首先，算笔经济账，受过高等教育的人即使开始不好找工作，但一旦拥有，就比较稳定，挣的也比小学毕业就进入职场的人多。其次，很多公司老板都是受过高等教育的人，他们创造了许多就业机会。然后文章驳斥反方观点短视。",
+    "题目本身很可笑：“在失业率高的国家，大部分学生只需要读完小学就行了。对那些没有希望找工作的学生来说，读中学没有意义。”",
+    "百分之九十以上的考生都会驳斥，I completely disagree with this view.（我完全不同意这个观点。）论据有很多：比如“天生我才必有用，谁也没有权利说一个人没有希望找到工作”。“高等教育的目的不仅是让学生将来找工作”，“小学毕业能找什么样的工作”，“如果都是小学毕业就业，失业率会更高”等。本文最后提到 Governments mustn't take shortcuts，解决就业问题，政府不能走捷径。shortcut 一词用得好，点出题目本身的观点看似是解决问题的捷径，其实是短视的 short-sighted，会导致恶性循环（vicious circle）。"
+  ],
+  "vocab": [
+    { "w": "universal", "ph": "/ˌjuːnɪˈvɜːsl/", "pos": "adj.", "zh": "普遍的" },
+    { "w": "affordable", "ph": "/əˈfɔːdəbl/", "pos": "adj.", "zh": "付得起钱的" },
+    { "w": "odd", "ph": "/ɒd/", "pos": "adj.", "zh": "临时的，不固定的" },
+    { "w": "struggle", "ph": "/ˈstrʌɡl/", "pos": "v.", "zh": "努力，奋斗" },
+    { "w": "analysis", "ph": "/əˈnæləsɪs/", "pos": "n.", "zh": "分析" },
+    { "w": "sacrifice", "ph": "/ˈsækrɪfaɪs/", "pos": "n.", "zh": "牺牲" },
+    { "w": "prosperity", "ph": "/prɒˈsperəti/", "pos": "n.", "zh": "繁荣" },
+    { "w": "shortcut", "ph": "/ˈʃɔːtkʌt/", "pos": "n.", "zh": "捷径" },
+    { "w": "out of reach", "zh": "达不到" },
+    { "w": "a waste of time", "zh": "时间上的浪费" },
+    { "w": "do one's part to", "zh": "尽自己的职责" },
+    { "w": "finish high school", "zh": "读完高中" },
+    { "w": "at an earlier age", "zh": "在比较早的年龄" },
+    { "w": "compare with", "zh": "和……比较" },
+    { "w": "have trouble (in) doing sth.", "zh": "做某事有困难" }
+  ],
+  "sentences": [
+    { "en": "While situations and circumstances may vary, in general we should do our part to make sure that as many people finish high school and university as possible.", "zh": "尽管情况与境遇各有不同，但总的来说，我们应当尽好自己的职责，确保尽可能多的人读完高中和大学。" },
+    { "en": "This may be true in the short term but it leaves the long-term problem of an undereducated and underdeveloped society.", "zh": "这在短期内或许属实，却会留下受教育不足、发展不足的社会这一长期问题。" },
+    { "en": "Governments must not take shortcuts when it comes to ensuring everyone receives a proper secondary education.", "zh": "在确保每个人都接受适当的中等教育这件事上，政府绝不能走捷径。" }
+  ],
+  "sourcePages": "213-215"
+}

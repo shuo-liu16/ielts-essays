@@ -1,0 +1,49 @@
+{
+  "id": 20,
+  "slug": "individual-environmentalism",
+  "category": "environment",
+  "title": "个人环保",
+  "question": "Individuals can do nothing to improve the environment; only governments and large companies can make a difference. To what extent do you agree or disagree?",
+  "questionZh": "个人对改善环境无能为力，只有政府和大公司才能带来改变。你在多大程度上同意或不同意？",
+  "paragraphs": [
+    { "en": "It is increasingly clear that humanity has strained and damaged the natural environment. We have nearly exhausted many natural resources and left a big carbon footprint on a fragile planet. While governments must no doubt create eco-friendly policy and do their part to bring about change, we as individuals have a crucial role to play as well.", "zh": "越来越清楚的是，人类已经使自然环境不堪重负、遭受破坏。我们几乎耗尽了许多自然资源，并在这个脆弱的星球上留下了巨大的碳足迹。政府无疑必须制定环保政策、尽自己的一份力带来改变，而我们个人同样可以发挥关键作用。" },
+    { "en": "In any ecosystem, all the parts are connected. The food we eat, the type of transport we choose, the way we consume and how much we consume as individuals all have a direct impact on the environment. Our individual habits might seem insignificant from our perspective, but at the macro level they add up in a big way.", "zh": "在任何一个生态系统中，所有部分都是相互关联的。我们吃的食物、选择的交通方式、消费的方式以及个人消费的多少，都直接影响着环境。从我们自身角度看，个人习惯似乎微不足道，但在宏观层面上，它们汇聚起来影响巨大。" },
+    { "en": "While seemingly powerless, individuals can actually do a lot to make a difference. We can drive hybrid cars, conserve on electricity and water, buy local organic food and support environmental friendly brands. These are sustainable practices that can create a ripple effect.", "zh": "个人看似无能为力，实际上却能做很多事来带来改变。我们可以开混合动力汽车，节约水电，购买本地有机食品，支持环保品牌。这些都是可持续的做法，能够产生涟漪效应。" },
+    { "en": "However, this is not to say that governments should not also carry their weight. By encouraging “green” business and creating incentives for good resource management and responsible consumption, they can help lead the way. Consider, for example, how US President Obama's words and plans about a “green economy” have led to signs of renewed economic optimism in America. Governments can set the tone for change and do a lot to harness individual good will and momentum.", "zh": "然而，这并不是说政府就不应承担起自己的那份责任。通过鼓励“绿色”商业、为良好的资源管理和负责任的消费创造激励机制，政府可以带头引路。例如，美国总统奥巴马关于“绿色经济”的言论与计划，已经让美国出现了经济乐观情绪重燃的迹象。政府能够为变革定下基调，并在善用个人的善意与动力方面大有可为。" },
+    { "en": "Surely individuals and governments must work together if we are to fix the environment. This is a problem that affects us all, individually and collectively; its solution must therefore involve us all.", "zh": "要修复环境，个人与政府无疑必须携手合作。这是一个影响我们每一个人的问题，无论个体还是集体；因此，它的解决也必须依靠我们所有人。" }
+  ],
+  "words": 265,
+  "commentary": [
+    "仔细阅读体会，这其实是一篇标准的五段式 15 句逻辑框架范文。",
+    "写作线索：首段，个人也很关键；第二段，个人和环境密切相关；第三段，我们可以做什么；第四段，让步，政府和公司当然可以起作用；末段，总结。",
+    "当题目中观点出现 only, always, best, must 等表示绝对化的单词时，比较容易驳斥。",
+    "本文第二句话写得精彩：We have nearly exhausted many natural resources and left a big carbon footprint on a fragile planet.（我们快要耗尽自然资源，并且已经在这个脆弱的星球上留下了一个巨大的碳足迹。）"
+  ],
+  "vocab": [
+    { "w": "strain", "ph": "/streɪn/", "pos": "vt.", "zh": "（因过度的压力）损伤" },
+    { "w": "exhaust", "ph": "/ɪɡˈzɔːst/", "pos": "vt.", "zh": "用尽，耗尽" },
+    { "w": "fragile", "ph": "/ˈfrædʒaɪl/", "pos": "adj.", "zh": "易碎的" },
+    { "w": "eco-friendly", "ph": "/ˌiːkəʊ ˈfrendli/", "pos": "adj.", "zh": "对生态环境友好的" },
+    { "w": "macro", "ph": "/ˈmækrəʊ/", "pos": "adj.", "zh": "宏观的" },
+    { "w": "hybrid", "ph": "/ˈhaɪbrɪd/", "pos": "adj.", "zh": "混合的，混合动力的" },
+    { "w": "sustainable", "ph": "/səˈsteɪnəbl/", "pos": "adj.", "zh": "可持续的" },
+    { "w": "ripple", "ph": "/ˈrɪpl/", "pos": "n.", "zh": "波纹" },
+    { "w": "incentive", "ph": "/ɪnˈsentɪv/", "pos": "n.", "zh": "激励" },
+    { "w": "optimism", "ph": "/ˈɒptɪmɪzəm/", "pos": "n.", "zh": "乐观" },
+    { "w": "momentum", "ph": "/məˈmentəm/", "pos": "n.", "zh": "动力" },
+    { "w": "create policy", "zh": "制定政策" },
+    { "w": "do one's part to do sth.", "zh": "尽职责做某事" },
+    { "w": "have a crucial role to do sth.", "zh": "在做某事上起关键作用" },
+    { "w": "have a direct impact on sth.", "zh": "在某事上有直接影响" },
+    { "w": "in a big way", "zh": "大规模地" },
+    { "w": "carry weight", "zh": "起作用" },
+    { "w": "lead the way", "zh": "带路，示范，引领" },
+    { "w": "set the tone for sth.", "zh": "为某事定调子" }
+  ],
+  "sentences": [
+    { "en": "We have nearly exhausted many natural resources and left a big carbon footprint on a fragile planet.", "zh": "我们几乎耗尽了许多自然资源，并在这个脆弱的星球上留下了巨大的碳足迹。" },
+    { "en": "While governments must no doubt create eco-friendly policy and do their part to bring about change, we as individuals have a crucial role to play as well.", "zh": "政府无疑必须制定环保政策、尽自己的一份力带来改变，而我们个人同样可以发挥关键作用。" },
+    { "en": "This is a problem that affects us all, individually and collectively; its solution must therefore involve us all.", "zh": "这是一个影响我们每一个人的问题，无论个体还是集体；因此，它的解决也必须依靠我们所有人。" }
+  ],
+  "sourcePages": "248-251"
+}

@@ -1,0 +1,46 @@
+{
+  "id": 4,
+  "slug": "gap-year",
+  "category": "education",
+  "title": "实习实践",
+  "question": "In some countries young people are encouraged to work or travel for a year between finishing high school and starting university. Discuss the advantages and disadvantages for young people to do this and give your opinion.",
+  "questionZh": "在一些国家，年轻人被鼓励在高中毕业与上大学之间用一年时间工作或旅行。请讨论年轻人这样做的利与弊，并给出你的观点。",
+  "paragraphs": [
+    { "en": "Generally speaking, in the past when students graduated from high school, they went to university or entered the workforce right away. This is no longer always the case. Many students now choose to “take a year off” and explore other options. Deciding whether or not this is wise is subjective but for many it can be positive.", "zh": "总的来说，过去学生高中毕业后，要么直接升入大学，要么立刻进入职场。如今情况已不再总是如此。许多学生现在选择“空出一年”，去探索其他可能。判断这样做是否明智带有主观性，但对许多人而言，它可能是积极的。" },
+    { "en": "On the one hand, taking time off allows a person to broaden one's horizons, to see and experience new cultures, to peak one's curiosity about new places. After all, not all things can be learned in the classroom. We can grow and mature from the challenges of living abroad. It also allows us to appreciate aspects of our own culture that we previously took for granted.", "zh": "一方面，空出一段时间能让人开阔眼界，去观察和体验新的文化，激发对新地方的好奇心。毕竟，并非所有东西都能在课堂上学到。我们能从海外生活的挑战中成长、成熟。它也让我们重新珍视自身文化中那些曾被我们视为理所当然的方面。" },
+    { "en": "But on the other hand, there is the risk that taking time off may cloud the student's mind by presenting him or her with too many options. Young minds are impressionable and sometimes they need structure. The desire to go back to school after being in society may become less appealing and this could negatively impact their long-term job opportunities.", "zh": "但另一方面，空出一年也有风险：过多的选择可能蒙蔽学生的心智。年轻的心灵容易受影响，有时他们需要一定的规范与结构。在社会上待过之后，重返校园的意愿可能不再那么有吸引力，而这可能对他们长远的就业机会产生负面影响。" },
+    { "en": "In the end, I feel that it comes down to what the individual wants to achieve in life. There is no “one size fits all” prescription. Personally, if I had the resources, I would make every effort to experience new places and challenge myself in new ways, but also commit to a university education afterward.", "zh": "说到底，我认为这归结为个人想在人生中实现什么。不存在“一刀切”的处方。就我个人而言，如果我有条件，我会尽一切努力去体验新的地方、以新的方式挑战自己，但之后也会坚定地投入大学教育。" },
+    { "en": "To summarise, we must be careful not to make this into a black and white issue. Instead, parents and children should do their best to discuss what course of action suits them best and be supportive.", "zh": "总之，我们必须小心，不要把这变成非黑即白的问题。相反，父母和孩子应当尽力商量，找出最适合自己的行动方案，并彼此支持。" }
+  ],
+  "words": 274,
+  "commentary": [
+    "写作观点：首段最后表达观点 Deciding whether or not this is wise is subjective but for many it can be positive. 工作或旅游一阵再上大学对大多数人来说有好处。第二段讲好处，第三段讲坏处。第四段首句观点递进：你的选择是取决于 what the individual wants to achieve in life；然后讲作者自己的选择。",
+    "本文表面上有 on the one hand; but on the other hand, in the end 等词组标记文章结构，但作者观点却暗度陈仓，经过三重递进，最后表达出自己的选择。难度大，不太适合考生模仿。",
+    "亮点在于文中用词地道，比如 impressionable；词组生动，比如 cloud the student's mind。"
+  ],
+  "vocab": [
+    { "w": "explore", "ph": "/ɪkˈsplɔː(r)/", "pos": "v.", "zh": "探究" },
+    { "w": "option", "ph": "/ˈɒpʃn/", "pos": "n.", "zh": "选项，选择" },
+    { "w": "curiosity", "ph": "/ˌkjʊəriˈɒsəti/", "pos": "n.", "zh": "好奇心" },
+    { "w": "mature", "ph": "/məˈtʃʊə(r)/", "pos": "v.", "zh": "成熟" },
+    { "w": "appreciate", "ph": "/əˈpriːʃieɪt/", "pos": "v.", "zh": "正确理解" },
+    { "w": "impressionable", "ph": "/ɪmˈpreʃənəbl/", "pos": "adj.", "zh": "容易受影响的" },
+    { "w": "appealing", "ph": "/əˈpiːlɪŋ/", "pos": "adj.", "zh": "吸引人的" },
+    { "w": "prescription", "ph": "/prɪˈskrɪpʃn/", "pos": "n.", "zh": "处方（文中比喻解决方案 = answer, solution）" },
+    { "w": "broaden one's horizons", "zh": "开阔某人的眼界" },
+    { "w": "experience new cultures", "zh": "体验新的文化" },
+    { "w": "peak one's curiosity", "zh": "激发某人的好奇心（即 pique）" },
+    { "w": "take sth. for granted", "zh": "对某事想当然" },
+    { "w": "cloud the student's mind", "zh": "蒙蔽了学生的思想" },
+    { "w": "come down to", "zh": "归结为" },
+    { "w": "one size fits all", "zh": "万能（一刀切）" },
+    { "w": "make every effort to", "zh": "尽一切努力去" },
+    { "w": "do their best to", "zh": "尽全力去" }
+  ],
+  "sentences": [
+    { "en": "On the one hand, taking time off allows a person to broaden one's horizons, to see and experience new cultures, to peak one's curiosity about new places.", "zh": "一方面，空出一段时间能让人开阔眼界，去观察和体验新的文化，激发对新地方的好奇心。" },
+    { "en": "There is no “one size fits all” prescription.", "zh": "不存在“一刀切”的处方。" },
+    { "en": "To summarise, we must be careful not to make this into a black and white issue.", "zh": "总之，我们必须小心，不要把这变成非黑即白的问题。" }
+  ],
+  "sourcePages": "211-213"
+}

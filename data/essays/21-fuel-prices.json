@@ -1,0 +1,42 @@
+{
+  "id": 21,
+  "slug": "fuel-prices",
+  "category": "environment",
+  "title": "燃油加价",
+  "question": "The best way to solve the world's environmental problems is to increase the price of fuel. To what extent do you agree or disagree? Use your own experience and give an example to support your idea.",
+  "questionZh": "解决世界环境问题的最佳方式是提高燃油价格。你在多大程度上同意或不同意？请结合自身经历并举例支持你的观点。",
+  "paragraphs": [
+    { "en": "The world's environmental problems are certainly connected to human behaviour, on that issue, everyone agrees. But how should we change our behaviour in order to protect the environment? One suggestion has been to raise the price of fuel to discourage driving. This is certainly one option that might help, but other approaches are also needed for a more sustainable future.", "zh": "世界的环境问题无疑与人类行为有关，在这一点上人人赞同。但我们应当如何改变自身行为以保护环境？有一种建议是提高燃油价格以抑制开车。这当然是可能有帮助的一种办法，但为了更可持续的未来，我们还需要其他途径。" },
+    { "en": "Raising the price of fuel can be somewhat effective. If fuel prices go up, either fewer people will drive or people will drive less, which makes sense for reducing pollution. But there are two issues with this: it is not enough to fix the problem completely and higher fuel prices might negatively affect industry and the economy.", "zh": "提高燃油价格可以起到一定效果。如果油价上涨，要么开车的人变少，要么人们开得更少，这对减少污染是说得通的。但这存在两个问题：它不足以彻底解决问题，而且更高的油价可能对工业和经济发展产生负面影响。" },
+    { "en": "One option to consider is making our cars more fuel-efficient so that they do not burn as much fuel and leave such a big carbon footprint. In my city, the government has placed strict standards on car manufacturers and we have more blue-sky days as a result. It is a win-win for both consumers and the environment.", "zh": "一个可以考虑的方案，是让汽车更省油，从而少烧燃料、少留这么大的碳足迹。在我所在的城市，政府对汽车制造商设定了严格标准，结果我们的蓝天变多了。这对消费者和环境是双赢。" },
+    { "en": "Another option to consider is developing green technologies like wind and solar. These are energy sources that are truly sustainable because they do not produce any pollution and there is an unlimited amount of them. The problem seems to be that it takes time and money to develop new technologies, but surely it is worth it in the long run.", "zh": "另一个可以考虑的方案，是发展风能、太阳能等绿色技术。这些是真正可持续的能源，因为它们不产生任何污染，而且取之不尽。问题似乎在于，开发新技术需要时间和金钱，但从长远看，这无疑是值得的。" },
+    { "en": "So, to summarise, while higher fuel prices might achieve less consumption, it is not a complete solution. Instead, or in addition, governments should look forward and help develop new breakthrough technologies and develop the eco-friendly resources we have. Surely this is the most effective way.", "zh": "因此，总而言之，提高油价或许能减少消耗，但它并不是一个完整的解决方案。相反，或者作为补充，政府应当着眼未来，帮助开发新的突破性技术，并开发我们已有的环保资源。这无疑才是最有效的途径。" }
+  ],
+  "words": 279,
+  "commentary": [
+    "写作线索：首段，不是 best，有其他措施；第二段，让步，燃油加价有作用；第三段，其他方案之减少汽车油耗；第四段，其他方案之发展环保能源；末段，总结。",
+    "2009 年中国油价飙升，专家美其名曰“与国际接轨”。同学们出国留学后会有切身体会，其实我们早已领先于世界。再加上国外城市之间、各州之间的高速公路鲜有买路钱，所以中国的驾车成本是很高的。曾和某雅思考官调侃，此君在中国生活多年，认为车贵、油贵、路贵、房贵，中国人民富裕啊！",
+    "当剑桥雅思的某位考官在中石油有一次心痛的加油经历后，这篇雅思写作题目就愤而出世了。考官在题目中设计了 best 这个绝对化单词，目的当然是希望全球的考生们一起来痛斥，提前堵住了下次以“环保”为借口的油价上涨。"
+  ],
+  "vocab": [
+    { "w": "discourage", "ph": "/dɪsˈkʌrɪdʒ/", "pos": "vt.", "zh": "不鼓励，阻碍" },
+    { "w": "option", "ph": "/ˈɒpʃn/", "pos": "n.", "zh": "选项，选择" },
+    { "w": "fuel-efficient", "zh": "燃料高效的" },
+    { "w": "strict", "ph": "/strɪkt/", "pos": "adj.", "zh": "严格的" },
+    { "w": "manufacturer", "ph": "/ˌmænjʊˈfæktʃərə(r)/", "pos": "n.", "zh": "制造商，厂商" },
+    { "w": "solar", "ph": "/ˈsəʊlə(r)/", "pos": "adj.", "zh": "太阳的" },
+    { "w": "breakthrough", "ph": "/ˈbreɪkθruː/", "pos": "n.", "zh": "突破" },
+    { "w": "be connected to", "zh": "和……有联系" },
+    { "w": "in order to", "zh": "为了" },
+    { "w": "reduce pollution", "zh": "减少污染" },
+    { "w": "produce pollution", "zh": "产生污染" },
+    { "w": "fix the problem", "zh": "解决问题" },
+    { "w": "be worth (doing)", "zh": "值得……" }
+  ],
+  "sentences": [
+    { "en": "If fuel prices go up, either fewer people will drive or people will drive less, which makes sense for reducing pollution.", "zh": "如果油价上涨，要么开车的人变少，要么人们开得更少，这对减少污染是说得通的。" },
+    { "en": "One option to consider is making our cars more fuel-efficient so that they do not burn as much fuel and leave such a big carbon footprint.", "zh": "一个可以考虑的方案，是让汽车更省油，从而少烧燃料、少留这么大的碳足迹。" },
+    { "en": "The problem seems to be that it takes time and money to develop new technologies, but surely it is worth it in the long run.", "zh": "问题似乎在于，开发新技术需要时间和金钱，但从长远看，这无疑是值得的。" }
+  ],
+  "sourcePages": "251-253"
+}

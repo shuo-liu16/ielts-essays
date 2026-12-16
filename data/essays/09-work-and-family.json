@@ -1,0 +1,50 @@
+{
+  "id": 9,
+  "slug": "work-and-family",
+  "category": "society",
+  "title": "工作、家庭",
+  "question": "Many people are busy with work and do not have enough time to spend with family and friends. Why does this happen? What are the effects of this on family life and society as a whole?",
+  "questionZh": "许多人忙于工作，没有足够的时间陪伴家人和朋友。为什么会这样？这对家庭生活和整个社会有什么影响？",
+  "paragraphs": [
+    { "en": "East or West, city or town, it seems that people all over are busier with work and have less time to spend with friends and family. Most people would agree that this trend is not desirable. We are social creatures and consequently need to spend enough time with the people we care about. As a society, we must do more to ensure that we reach a healthy balance between work and private time.", "zh": "无论东方西方、城市乡镇，似乎各地的人们都越来越忙于工作，陪伴朋友和家人的时间越来越少。大多数人都会同意，这一趋势并不可取。我们是社会性动物，因此需要花足够的时间与我们在乎的人相处。作为社会，我们必须做得更多，以确保在工作与私人时间之间达成健康的平衡。" },
+    { "en": "Let's begin by considering how this problem starts: work. Nowadays in most marriages, both the man and woman work in order to pay the bills. But when they come home they are often too tired for any quality family time. As well, if there are children, they most likely need to hire a nanny or use a daycare service, again meaning less family time.", "zh": "先来看看这个问题从何而起：工作。如今在大多数婚姻中，男女双方都要工作以支付账单。可回到家时，他们往往累得再也没有精力享受高质量的家庭时光。此外，如果有了孩子，他们多半需要请保姆或使用日托服务，这同样意味着家庭时间更少。" },
+    { "en": "The effects of all this work are not positive. Children may grow up not really having a close relationship with their parents. It is scary to think that they may be closer with a babysitter than their biological parents! And for the husband and wife, all that work can lead to fatigue and stress on the marriage.", "zh": "所有这一切工作带来的影响并不积极。孩子长大后，可能与父母并没有真正亲密的关系。想想他们也许跟保姆比跟亲生父母还亲，这太吓人了！而对夫妻双方来说，所有这些工作都会带来疲惫，给婚姻造成压力。" },
+    { "en": "On the macro level, looking at society, we see a similar negative picture. More and more people feel isolated. People are more concerned with making money than maintaining relationships. The result is that people often behave selfishly and thus feel lonely and depressed when they realise they are alone. No wonder there are so many confused people seeing psychologists!", "zh": "从宏观层面看社会，我们看到的同样是一幅消极图景。越来越多的人感到孤立。人们更关心赚钱，而不是维系关系。结果是，人们常常表现得自私，而在意识到自己孤身一人时，又感到孤独和沮丧。难怪有那么多困惑的人去看心理医生！" },
+    { "en": "In a nutshell, the effects of a fast-paced, working society are generally less-than-desirable. In our efforts to get ahead and be successful, we must make sure that we do not neglect the most important things in life: our relationships. That is what makes life worthwhile.", "zh": "简言之，快节奏的职场社会所带来的影响总体并不理想。在努力出人头地、追求成功的过程中，我们必须确保不忽视生活中最重要的东西：我们的人际关系。那才是让生活值得一过的东西。" }
+  ],
+  "words": 299,
+  "commentary": [
+    "写作线索：首段，问题来啦；第二段，问题是怎么来的；第三段，对个人家庭的影响；第四段，对社会的影响；末段，要重视问题啊。结构清晰，直击题目要求。",
+    "通过本文，我们要学习一种高级的写作技法——夸张，会给读者留下深刻印象。比如本文中的两句：It is scary to think that they may be closer with a babysitter than their biological parents!（想想孩子长大后对保姆比对他们的亲生父母还要亲，这太吓人了！）No wonder there are so many confused people seeing psychologists!（难怪这么多困惑的人去看心理医生！）",
+    "更多例句，请参考本书第 115 页“点缀高级写作技法”。"
+  ],
+  "vocab": [
+    { "w": "private", "ph": "/ˈpraɪvət/", "pos": "adj.", "zh": "私人的" },
+    { "w": "nanny", "ph": "/ˈnæni/", "pos": "n.", "zh": "保姆，奶妈" },
+    { "w": "daycare", "ph": "/ˈdeɪkeə/", "pos": "n.", "zh": "日托" },
+    { "w": "babysitter", "ph": "/ˈbeɪbisɪtə(r)/", "pos": "n.", "zh": "临时照顾幼儿者" },
+    { "w": "biological", "ph": "/ˌbaɪəˈlɒdʒɪkl/", "pos": "adj.", "zh": "生物学的" },
+    { "w": "fatigue", "ph": "/fəˈtiːɡ/", "pos": "n.", "zh": "疲乏，疲劳" },
+    { "w": "isolated", "ph": "/ˈaɪsəleɪtɪd/", "pos": "adj.", "zh": "隔离的，孤立的" },
+    { "w": "maintain", "ph": "/meɪnˈteɪn/", "pos": "vt.", "zh": "维持" },
+    { "w": "selfishly", "ph": "/ˈselfɪʃli/", "pos": "adv.", "zh": "自私地" },
+    { "w": "depressed", "ph": "/dɪˈprest/", "pos": "adj.", "zh": "沮丧的" },
+    { "w": "psychologist", "ph": "/saɪˈkɒlədʒɪst/", "pos": "n.", "zh": "心理学家" },
+    { "w": "fast-paced", "ph": "/ˌfɑːst ˈpeɪst/", "pos": "adj.", "zh": "快速的" },
+    { "w": "neglect", "ph": "/nɪˈɡlekt/", "pos": "vt.", "zh": "忽视" },
+    { "w": "worthwhile", "ph": "/ˌwɜːθˈwaɪl/", "pos": "adj.", "zh": "值得做的，值得出力的" },
+    { "w": "care about", "zh": "关心" },
+    { "w": "reach a balance between... and...", "zh": "在……两者之间达到一种平衡" },
+    { "w": "grow up", "zh": "长大" },
+    { "w": "have a close relationship with", "zh": "和有密切关系" },
+    { "w": "lead to", "zh": "导致" },
+    { "w": "get ahead", "zh": "走在前面，获得成功" },
+    { "w": "make sure", "zh": "确定" }
+  ],
+  "sentences": [
+    { "en": "It is scary to think that they may be closer with a babysitter than their biological parents!", "zh": "想想他们也许跟保姆比跟亲生父母还亲，这太吓人了！" },
+    { "en": "People are more concerned with making money than maintaining relationships.", "zh": "人们更关心赚钱，而不是维系关系。" },
+    { "en": "In our efforts to get ahead and be successful, we must make sure that we do not neglect the most important things in life: our relationships.", "zh": "在努力出人头地、追求成功的过程中，我们必须确保不忽视生活中最重要的东西：我们的人际关系。" }
+  ],
+  "sourcePages": "223-225"
+}

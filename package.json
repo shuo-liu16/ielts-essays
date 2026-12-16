@@ -1,0 +1,12 @@
+{
+  "name": "ielts-essays",
+  "version": "1.0.0",
+  "private": true,
+  "description": "范文馆 · 雅思写作真经 33 篇范文与解析（静态站点）",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "serve": "node scripts/serve.js",
+    "check": "node scripts/check.js"
+  },
+  "engines": { "node": ">=18" }
+}

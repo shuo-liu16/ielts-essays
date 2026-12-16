@@ -1,0 +1,46 @@
+{
+  "id": 13,
+  "slug": "multiculturalism",
+  "category": "culture",
+  "title": "多元文化",
+  "question": "Multicultural societies, which are a mixture of different ethnic groups, bring more benefits than drawbacks for a country. To what extent do you agree or disagree with this conclusion?",
+  "questionZh": "由不同族群混合而成的多元文化社会，给一个国家带来的好处多于弊端。你在多大程度上同意或不同意这一结论？",
+  "paragraphs": [
+    { "en": "In an era of globalisation our societies have become increasingly multicultural. Most international cities have become melting pots for immigrants from all over the world seeking a better life. While there are both benefits and drawbacks to a multicultural society, it is safe to say that the pros outweigh the cons.", "zh": "在全球化时代，我们的社会日益多元。大多数国际化城市已成为来自世界各地、追寻更好生活的移民的大熔炉。多元文化社会固然有利有弊，但完全可以肯定，利大于弊。" },
+    { "en": "First of all, people from different countries bring beautiful traditions with them. Think of all the wonderful international food, music, customs and culture that these immigrants bring. They make our cities vibrant and attractive places to live in and to visit for tourists. Think of all the China towns across the world, for example.", "zh": "首先，来自不同国家的人带来了美好的传统。想想这些移民带来的各国美食、音乐、风俗与文化吧。他们让我们的城市充满活力，成为宜居且吸引游客的地方。例如，想一想遍布世界各地的唐人街吧。" },
+    { "en": "Moreover, most of the people who immigrate from other countries are industrious. First generation immigrants often leave their home countries because of war and other bad circumstances. So when they make a new start, they tend to be appreciative and work hard to save money and create a good home for their kids. They tend to be model citizens.", "zh": "此外，从其他国家移居而来的人大多勤劳。第一代移民往往因战争和其他恶劣处境而离开故土。因此，当他们重新开始时，往往心怀感激，努力工作、攒钱，为孩子营造一个良好的家。他们往往是模范公民。" },
+    { "en": "On the flip side, there can be some challenges. Not all immigrants can speak the local language well and that causes problems for assimilating. Such people often tend to stick with friends of their own ethnicity. And sometimes, different religious and ethnic traditions have trouble coexisting peacefully. But generally speaking such conflicts are few.", "zh": "另一方面，也存在一些挑战。并非所有移民都能说好当地语言，这给同化带来问题。这类人往往倾向于和自己同族的朋友待在一起。有时，不同的宗教与族群传统难以和平共存。但总的来说，这类冲突并不多。" },
+    { "en": "So the bottom line is that multiculturalism is a generally positive trend. By living with people from other places our horizons are broadened and we can become more accepting. Surely this is a positive trend in the age of a global village.", "zh": "所以底线在于：多元文化总体上是积极的趋势。与来自其他地方的人共同生活，我们的眼界得以开阔，也能变得更加包容。在地球村的时代，这无疑是一种积极的趋势。" }
+  ],
+  "words": 260,
+  "commentary": [
+    "写作线索：首段，赞同题目观点；第二段，生活更加丰富多彩；第三段，移民大多更勤奋；第四段，不利的因素；末段，总结，我们对多元文化的态度应该是 accepting（包容）。",
+    "多元文化的利弊探讨是雅思写作题库中的一个重点，本文的思想和句子值得考生认真学习。第二段最后一句的例子很有特点：Think of all the China towns across the world, for example.（想一想世界各地的中国城吧）相信读完这一句，所有中国读者都会被迫承认多元文化一定会给当地带来好处。",
+    "老外不可怕，可怕的是会拍中国人马屁的老外，更可怕的是他写的雅思范文！"
+  ],
+  "vocab": [
+    { "w": "ethnic", "ph": "/ˈeθnɪk/", "pos": "adj.", "zh": "人种的，种族的" },
+    { "w": "multicultural", "ph": "/ˌmʌltiˈkʌltʃərəl/", "pos": "adj.", "zh": "多元文化的" },
+    { "w": "immigrant", "ph": "/ˈɪmɪɡrənt/", "pos": "n.", "zh": "移民" },
+    { "w": "custom", "ph": "/ˈkʌstəm/", "pos": "n.", "zh": "风俗" },
+    { "w": "vibrant", "ph": "/ˈvaɪbrənt/", "pos": "adj.", "zh": "充满活力的" },
+    { "w": "industrious", "ph": "/ɪnˈdʌstriəs/", "pos": "adj.", "zh": "勤劳的" },
+    { "w": "flip", "ph": "/flɪp/", "pos": "n.", "zh": "翻转" },
+    { "w": "assimilate", "ph": "/əˈsɪməleɪt/", "pos": "v.", "zh": "同化" },
+    { "w": "coexist", "ph": "/ˌkəʊɪɡˈzɪst/", "pos": "vi.", "zh": "共存" },
+    { "w": "conflict", "ph": "/ˈkɒnflɪkt/", "pos": "n.", "zh": "冲突" },
+    { "w": "accepting", "ph": "/əkˈseptɪŋ/", "pos": "adj.", "zh": "包容的" },
+    { "w": "in an era / age of globalisation", "zh": "在全球化时代" },
+    { "w": "melting pot", "zh": "熔炉" },
+    { "w": "across the world = all over the world", "zh": "遍布世界" },
+    { "w": "tend to be", "zh": "往往是" },
+    { "w": "stick with", "zh": "和……黏在一起" },
+    { "w": "the bottom line", "zh": "底线" }
+  ],
+  "sentences": [
+    { "en": "In an era of globalisation our societies have become increasingly multicultural.", "zh": "在全球化时代，我们的社会日益多元。" },
+    { "en": "While there are both benefits and drawbacks to a multicultural society, it is safe to say that the pros outweigh the cons.", "zh": "多元文化社会固然有利有弊，但完全可以肯定，利大于弊。" },
+    { "en": "By living with people from other places our horizons are broadened and we can become more accepting.", "zh": "与来自其他地方的人共同生活，我们的眼界得以开阔，也能变得更加包容。" }
+  ],
+  "sourcePages": "233-235"
+}

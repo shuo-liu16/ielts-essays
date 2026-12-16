@@ -1,0 +1,45 @@
+{
+  "id": 8,
+  "slug": "children-and-screen-time",
+  "category": "society",
+  "title": "儿童主题",
+  "question": "Some people believe that time spent on television, video and computer games can be beneficial to children. Others believe this has negative effects on a child. Discuss both views and give your own opinion.",
+  "questionZh": "有人认为，花在看电视、玩视频游戏和电脑游戏上的时间对孩子有益；也有人认为这会给孩子带来负面影响。请讨论双方观点并给出你自己的看法。",
+  "paragraphs": [
+    { "en": "In recent years parents have had to make tough decisions about how much time their kids should spend watching TV and playing computer or video games. Some have argued that they are not only a waste of time, but potentially harmful. Others, however, claim that kids should be kids and deserve some entertainment. Personally, I feel that the best approach is moderation.", "zh": "近年来，父母不得不就孩子该花多少时间看电视、玩电脑游戏或视频游戏做出艰难的决定。有人认为这些东西不仅浪费时间，还可能有害；然而也有人主张，孩子就该有孩子的样子，理应得到一些娱乐。就我个人而言，我认为最好的办法是适度。" },
+    { "en": "On the one hand, too much TV and gaming can have a negative influence. Physically, hours in front of a monitor are harmful on the eyes. And mentally if kids spend too much time living in a virtual world, they may lose the ability to make friends and socialise in a normal way. Moreover, seeing too much violence and questionable content could influence young people's behaviour, as they are impressionable.", "zh": "一方面，过多地看电视和玩游戏会产生负面影响。在身体上，一连几个小时待在屏幕前会伤害眼睛；在心理上，如果孩子花太多时间生活在虚拟世界里，他们可能失去正常交友与社交的能力。此外，过多接触暴力和尚有争议的内容会影响年轻人的行为，因为他们容易受影响。" },
+    { "en": "On the other hand, all children need to have fun and play. If students only study, they will surely suffer from mental and emotional pressure and stress. Also, not all content on TV or online is unhealthy; there are lots of educational shows and content that is positive.", "zh": "另一方面，所有孩子都需要娱乐和玩耍。如果学生只知道学习，他们必然会承受心理与情绪上的压力和紧张。而且，电视或网络上的内容并非全都不健康；有许多教育类节目和积极正面的内容。" },
+    { "en": "Speaking from personal experience, I think the right approach is to have a healthy balance. In this regard, parents have a responsibility to set boundaries and make sure that the content their kids are viewing is appropriate. As well, TV and video games are not the only ways to have fun, so parents should encourage their kids to interact and play with other kids in person too.", "zh": "从个人经验来说，我认为正确的做法是保持健康的平衡。在这方面，父母有责任设定界限，确保孩子观看的内容是适宜的。同时，电视和视频游戏并不是娱乐的唯一方式，所以父母也应鼓励孩子亲自与其他孩子互动玩耍。" },
+    { "en": "In the end, we should follow our common sense. Parents should be firm but fair with letting their kids play online or in front of a TV screen. Most things in moderation are healthy, and TV and video games are no different.", "zh": "归根结底，我们应当遵从常识。在允许孩子上网或在电视屏幕前玩耍这件事上，父母应当严格而公平。大多数事情只要适度都是健康的，电视和视频游戏也不例外。" }
+  ],
+  "words": 289,
+  "commentary": [
+    "写作线索：观点中立，适度即可。第二段 on the one hand，讲负面；第三段 on the other hand，讲正面；最后讲家长要重视和起作用。",
+    "经典的中立型文章。可学习的点很多：首先，首段最后一句中 The best approach is moderation（最好的办法是适度），moderation 一词可以理解为中文的“（把握）火候”，是中立文章的点睛大词，不可不学。其次，第二段中分别用 physically 和 mentally 拓展了写作思路。最后，文章末句提升至哲学高度：Most things in moderation are healthy, and TV and video games are no different.（大多数事情适度都是好的，电视和视频游戏也不例外）是啊，适度饮酒对身体好；打打小麻将，买买彩票还怡情呢。但最难把握的就是这个 moderation“度”啊！"
+  ],
+  "vocab": [
+    { "w": "deserve", "ph": "/dɪˈzɜːv/", "pos": "vt.", "zh": "应受，值得" },
+    { "w": "moderation", "ph": "/ˌmɒdəˈreɪʃn/", "pos": "n.", "zh": "适度" },
+    { "w": "socialise", "ph": "/ˈsəʊʃəlaɪz/", "pos": "v.", "zh": "社会交往" },
+    { "w": "virtual", "ph": "/ˈvɜːtʃuəl/", "pos": "adj.", "zh": "虚拟的" },
+    { "w": "questionable", "ph": "/ˈkwestʃənəbl/", "pos": "adj.", "zh": "有问题的" },
+    { "w": "interact", "ph": "/ˌɪntərˈækt/", "pos": "vi.", "zh": "互相作用，互相影响" },
+    { "w": "firm", "ph": "/fɜːm/", "pos": "adj.", "zh": "严格的" },
+    { "w": "make decision", "zh": "作出决定" },
+    { "w": "spend some time (in) doing sth. / spend some time on sth.", "zh": "花时间在（做）某事上" },
+    { "w": "have a negative influence", "zh": "有不良影响" },
+    { "w": "be harmful to / on sth.", "zh": "对……有伤害" },
+    { "w": "make friends", "zh": "交朋友" },
+    { "w": "suffer from", "zh": "遭受" },
+    { "w": "in this regard", "zh": "在这点上" },
+    { "w": "have a responsibility to do sth.", "zh": "有责任去做某事" },
+    { "w": "set boundaries", "zh": "限制" },
+    { "w": "in person", "zh": "亲自" }
+  ],
+  "sentences": [
+    { "en": "And mentally if kids spend too much time living in a virtual world, they may lose the ability to make friends and socialise in a normal way.", "zh": "在心理上，如果孩子花太多时间生活在虚拟世界里，他们可能失去正常交友与社交的能力。" },
+    { "en": "As well, TV and video games are not the only ways to have fun, so parents should encourage their kids to interact and play with other kids in person too.", "zh": "同时，电视和视频游戏并不是娱乐的唯一方式，所以父母也应鼓励孩子亲自与其他孩子互动玩耍。" },
+    { "en": "Most things in moderation are healthy, and TV and video games are no different.", "zh": "大多数事情只要适度都是健康的，电视和视频游戏也不例外。" }
+  ],
+  "sourcePages": "220-222"
+}

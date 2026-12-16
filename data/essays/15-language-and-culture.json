@@ -1,0 +1,41 @@
+{
+  "id": 15,
+  "slug": "language-and-culture",
+  "category": "culture",
+  "title": "语言学习",
+  "question": "In order to learn a language well, we should learn about the country as well as the cultures and lifestyles of the people who speak it. To what extent do you agree or disagree?",
+  "questionZh": "要学好一门语言，我们应当了解这个国家以及说这门语言的人的文化与生活方式。你在多大程度上同意或不同意？",
+  "paragraphs": [
+    { "en": "How to learn a language effectively is not easy to summarise. One popular opinion, however, is the view that language acquisition should also involve a broader understanding of the culture and people who speak it. Considering this claim it is clear that we “should” use a broader cultural approach when studying a second language, and “must” if we wish to do it successfully.", "zh": "如何高效地学习一门语言，并不容易一言以蔽之。然而有一种流行的看法是：语言习得还应包括对说这门语言的人及其文化更广泛的理解。审视这一主张便可明白：学习第二语言时，我们“应当”采用更宽泛的文化视角；若想真正学好，则“必须”如此。" },
+    { "en": "Let's begin by considering how language is shaped by society and culture. The fact that we have different languages demonstrates that we have different backgrounds. Anyone who has tried learning a second language soon realises that you cannot substitute one word for another because words are concepts and some concepts are unique to a particular culture. So, learning a language means learning how people think and express ideas.", "zh": "先来看看语言是如何被社会与文化塑造的。我们拥有不同的语言，这一事实本身就说明我们有着不同的背景。任何尝试过学习第二语言的人都会很快意识到，你不能简单地用一个词替换另一个词，因为词语就是概念，而有些概念是某种文化所独有的。所以，学习一门语言，就意味着学习人们如何思考、如何表达思想。" },
+    { "en": "More importantly, we should consider the purpose of learning a second language: to communicate. It is impossible to communicate with a person and not know something of their culture and background. American TV shows and movies, for example, taught me a lot about the mindset of typical westerners and really helped when I actually travelled to America two years ago.", "zh": "更重要的是，我们应当思考学习第二语言的目的是什么：交流。与人交流却对其文化和背景一无所知，是不可能的。例如，美国的电视剧和电影让我对典型西方人的思维方式了解颇多，两年前我真正去美国旅行时，这些了解确实帮了大忙。" },
+    { "en": "Of course some argue that language is just about memorising words and we should not waste our time with broader context, but this is misguided. No language can be taught or learned purely as a science.", "zh": "当然，有人争辩说语言不过是记单词，我们不该把时间浪费在更宽泛的背景上，但这种观点是被误导的。没有任何一门语言可以纯粹当作一门科学来教或学。" },
+    { "en": "Separating language from culture is not only impossible, but it's counterproductive. Only by digging into the social background and mentality of native speakers can we hope to communicate with them effectively.", "zh": "把语言与文化割裂开来，不仅不可能，而且适得其反。唯有深入钻研母语者的社会背景与心态，我们才有望与他们进行有效的交流。" }
+  ],
+  "words": 258,
+  "commentary": [
+    "写作线索：首段，学语言要学相应的文化，那是必须的；第二段，因为有不同的文化，才有不同语言；第三段，语言的目的是交流，有效的交流沟通当然要了解对方的文化；第四段，让步后反驳反方观点；末段，总结。",
+    "我和加汉老师过去一起作讲座时经常惺惺相惜，很多思想是共通的，其中一点就是：To learn a language is to learn a culture.",
+    "关于这个题目，加汉老师原来的稿子更精彩，由于难度太大，不适合广大考生学习模仿，被我给打回去修改成现在的样子。我又不忍让原文蒙尘，于是把它收录在本书的第 203 页，供大家欣赏。"
+  ],
+  "vocab": [
+    { "w": "acquisition", "ph": "/ˌækwɪˈzɪʃn/", "pos": "n.", "zh": "获得，习得" },
+    { "w": "demonstrate", "ph": "/ˈdemənstreɪt/", "pos": "vt.", "zh": "展示，证明" },
+    { "w": "substitute", "ph": "/ˈsʌbstɪtjuːt/", "pos": "v.", "zh": "替代" },
+    { "w": "mindset", "ph": "/ˈmaɪndset/", "pos": "n.", "zh": "思维模式，观念心态" },
+    { "w": "misguided", "ph": "/ˌmɪsˈɡaɪdɪd/", "pos": "adj.", "zh": "被误导的" },
+    { "w": "counterproductive", "ph": "/ˌkaʊntəprəˈdʌktɪv/", "pos": "adj.", "zh": "反效果的" },
+    { "w": "mentality", "ph": "/menˈtæləti/", "pos": "n.", "zh": "心态，思想" },
+    { "w": "try doing", "zh": "试着做某事（区别：try one's best to do 全力以赴做某事）" },
+    { "w": "substitute A for B", "zh": "用 A 替换 B" },
+    { "w": "the purpose of doing sth.", "zh": "做某事的目的" },
+    { "w": "separate... from...", "zh": "将两者分开" },
+    { "w": "dig into", "zh": "钻研" }
+  ],
+  "sentences": [
+    { "en": "So, learning a language means learning how people think and express ideas.", "zh": "所以，学习一门语言，就意味着学习人们如何思考、如何表达思想。" },
+    { "en": "Separating language from culture is not only impossible, but it's counterproductive.", "zh": "把语言与文化割裂开来，不仅不可能，而且适得其反。" },
+    { "en": "Only by digging into the social background and mentality of native speakers can we hope to communicate with them effectively.", "zh": "唯有深入钻研母语者的社会背景与心态，我们才有望与他们进行有效的交流。" }
+  ],
+  "sourcePages": "237-239"
+}

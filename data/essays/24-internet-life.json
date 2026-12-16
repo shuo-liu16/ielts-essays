@@ -1,0 +1,44 @@
+{
+  "id": 24,
+  "slug": "internet-life",
+  "category": "technology",
+  "title": "网络生活",
+  "question": "It is now possible to perform everyday tasks such as banking, shopping and business transactions without meeting people face to face. What effects may it have on the individual and society as a whole?",
+  "questionZh": "如今，银行业务、购物和商业交易等日常事务都可以在不见面的情况下完成。这可能对个人和整个社会产生什么影响？",
+  "paragraphs": [
+    { "en": "15 or 20 years ago, few people could have imagined that the Internet would impact us so greatly. Even now, we are only beginning to realise its potential: online shopping, live online meetings and social media, to name just a few. At first glance it certainly seems that we are truly entering a brave new world, but just how fundamentally different that world will be is hard to say.", "zh": "15 或 20 年前，很少有人能想象互联网会如此深刻地影响我们。即便现在，我们也才刚刚开始认识它的潜力：网上购物、在线直播会议和社交媒体，仅举几例。乍一看，我们确实像是正在进入一个美丽新世界，但那个世界究竟会有多么根本的不同，却很难说清。" },
+    { "en": "To state the obvious, an interactive, online world has made our lives infinitely more convenient. Sending a letter is as easy as typing and pressing “send”; you can shop and compare prices with the click of a mouse, and without ever leaving the comfort of one's home more and more people can work remotely and thus spend more quality time with family.", "zh": "显而易见的是，互动式的网络世界让我们的生活便利了无数倍。寄一封信就像打字再按一下“发送”那样简单；你只需点击鼠标就能购物比价；而且，越来越多的人可以不必离开舒适的家而远程工作，从而与家人共度更多高质量的时光。" },
+    { "en": "But to acknowledge only the positive impact would be short sighted. If “convenience” is what we gain from all of this technology, then a personal touch is one of the things we lose. As humans, we thrive off of our daily interactions with coworkers, people at the bank, the clerk in a department store etc. Surely we do not want to end up isolated in our homes, living solely in a virtual world.", "zh": "但如果只承认积极影响，就未免短视了。如果“便利”是我们从这些技术中获得的东西，那么人情味就是我们失去的东西之一。作为人，我们靠与同事、银行职员、百货商店店员等的日常交往而生机勃勃。我们当然不想最终把自己隔绝在家中，完全生活在一个虚拟世界里。" },
+    { "en": "Personally, I think we should find a balance between the Internet's benefits and risks. For example, we can message our friends online, but this needn't replace traditional communication. Perhaps in the short-term we are overwhelmed with these new gadgets, but as time goes on I am sure that we will maintain real, personal interaction as well.", "zh": "就我个人而言，我认为我们应当在互联网的益处与风险之间找到平衡。例如，我们可以在线给朋友发消息，但这不必取代传统的交流方式。也许短期内我们被这些新玩意儿弄得眼花缭乱，但随着时间推移，我相信我们同样会保留真实的、面对面的互动。" },
+    { "en": "Like any other tool, the Internet has the potential to create positive or negative outcomes. What is important to remember is that while technologies change, our behaviour really does not. I believe we will find a way to let the Internet be shaped by our lives and not vice versa.", "zh": "和任何其他工具一样，互联网有可能带来积极或消极的结果。重要的是要记住：技术在变，我们的行为其实并没有变。我相信，我们会找到一种方式，让互联网由我们的生活来塑造，而不是反过来。" }
+  ],
+  "words": 309,
+  "commentary": [
+    "写作线索：首段，世界变化快；第二段，好的影响；第三段，坏的影响；第四段，我们要平衡；末段，总结。",
+    "科技类的题目大多论据比较好写，但众多考生的观点容易雷同，脱颖而出很难。本文最后一句是上佳之作：I believe we will find a way to let the Internet be shaped by our lives and not vice versa.（我相信我们会找到一种方式让我们的生活改变网络的应用，而不是让网络改变我们的生活。）毕竟，科技应以人为本。（Technologies should be people-oriented.）"
+  ],
+  "vocab": [
+    { "w": "infinitely", "ph": "/ˈɪnfɪnətli/", "pos": "adv.", "zh": "无限地" },
+    { "w": "remotely", "ph": "/rɪˈməʊtli/", "pos": "adv.", "zh": "远距离地" },
+    { "w": "acknowledge", "ph": "/əkˈnɒlɪdʒ/", "pos": "vt.", "zh": "承认" },
+    { "w": "thrive", "ph": "/θraɪv/", "pos": "v.", "zh": "兴旺" },
+    { "w": "coworker = workmate", "ph": "/ˈkəʊwɜːkə/", "pos": "n.", "zh": "同事" },
+    { "w": "solely", "ph": "/ˈsəʊlli/", "pos": "adv.", "zh": "独自地" },
+    { "w": "overwhelm", "ph": "/ˌəʊvəˈwelm/", "pos": "vt.", "zh": "淹没" },
+    { "w": "gadget", "ph": "/ˈɡædʒɪt/", "pos": "n.", "zh": "小器具，小玩意，新发明" },
+    { "w": "maintain", "ph": "/meɪnˈteɪn/", "pos": "vt.", "zh": "维持" },
+    { "w": "outcome", "ph": "/ˈaʊtkʌm/", "pos": "n.", "zh": "结果，成果" },
+    { "w": "at first glance", "zh": "乍一看" },
+    { "w": "with the click of a mouse", "zh": "只需鼠标一点" },
+    { "w": "in a virtual world", "zh": "在虚拟世界中" },
+    { "w": "be overwhelmed with", "zh": "陷入……之中" },
+    { "w": "create positive or negative outcomes", "zh": "产生好或坏的结果" },
+    { "w": "vice versa", "zh": "反之亦然" }
+  ],
+  "sentences": [
+    { "en": "Sending a letter is as easy as typing and pressing “send”; you can shop and compare prices with the click of a mouse, and without ever leaving the comfort of one's home more and more people can work remotely and thus spend more quality time with family.", "zh": "寄一封信就像打字再按一下“发送”那样简单；你只需点击鼠标就能购物比价；而且，越来越多的人可以不必离开舒适的家而远程工作，从而与家人共度更多高质量的时光。" },
+    { "en": "But to acknowledge only the positive impact would be short sighted.", "zh": "但如果只承认积极影响，就未免短视了。" },
+    { "en": "I believe we will find a way to let the Internet be shaped by our lives and not vice versa.", "zh": "我相信，我们会找到一种方式，让互联网由我们的生活来塑造，而不是反过来。" }
+  ],
+  "sourcePages": "257-259"
+}

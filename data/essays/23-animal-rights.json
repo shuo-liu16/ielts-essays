@@ -1,0 +1,41 @@
+{
+  "id": 23,
+  "slug": "animal-rights",
+  "category": "environment",
+  "title": "动物保护",
+  "question": "Some people think it is acceptable to use animals for the benefit of humans. Other people think it is wrong to exploit animals for human purposes. Discuss both views and give your own opinion.",
+  "questionZh": "有人认为为了人类的利益而利用动物是可以接受的；也有人认为为了人类的目的而剥削动物是错误的。请讨论双方观点并给出你自己的看法。",
+  "paragraphs": [
+    { "en": "Man has always existed alongside other animals, and for most of our history we have used animals in one way or another. In recent years, however, many have argued that using animals is both cruel and unnecessary and that we should change our reliance on them. My view is that we should take a balanced approach that is not extreme either way.", "zh": "人类一直与其他动物共存，而在我们历史的大部分时间里，我们总以这样或那样的方式利用动物。然而近年来，许多人主张利用动物既残酷又无必要，我们应当改变对动物的依赖。我的看法是，我们应采取一种不偏向任何极端的平衡之道。" },
+    { "en": "Those supporting animal rights argue that animals have feelings and thought and that to kill them for food or other uses is murder. They make a good point by suggesting that unlike in ancient times, we nowadays have alternative forms of medicine and food and clothing. According to this view, we should be more conscious of our behaviour and impact on all creatures.", "zh": "支持动物权利的人主张，动物有感觉、有思想，为食物或其他用途杀死它们就是谋杀。他们提出了一个有说服力的观点：与古代不同，如今我们已有药物、食物和衣物的替代品。按照这一观点，我们应当更留意自身行为以及对所有生灵的影响。" },
+    { "en": "The other side, however, points out that humans are unique and superior to animals. Therefore, they argue, we should use animals in whatever way we need, whether it's for food or medical research or whatever else. Certainly in the past, this has been a practical and easy argument to support.", "zh": "然而另一方指出，人类是独特的，且优越于动物。因此他们主张，我们应当按需要以任何方式利用动物，无论是食用、医学研究还是其他用途。诚然，在过去，这是一个实用且容易站得住脚的论点。" },
+    { "en": "But I feel that in modern society we can and should at least cut down on our reliance on animals. At the very least we can eat less meat (which is healthier) and we do not need to wear fur. In some cases though, like medicine, we should use animals for testing if it can save human lives, but only if there are no other options.", "zh": "但我觉得，在现代社会，我们能够也应该至少减少对动物的依赖。最起码我们可以少吃肉（这更健康），也不必穿皮草。不过在有些情况下，比如医药，如果能挽救人的生命，我们应当用动物做试验——但仅限于别无他法之时。" },
+    { "en": "So to sum it up, we can and should make an effort to exploit animals less. Of course, it is not realistic to change our habits overnight, but it seems that doing so is part of our evolution. We should be aware of our past, but always look forward.", "zh": "所以总而言之，我们能够也应该努力减少对动物的剥削。当然，一夜之间改变习惯并不现实，但这样做似乎是我们进化的一部分。我们应当铭记过去，但永远向前看。" }
+  ],
+  "words": 290,
+  "commentary": [
+    "写作线索：首段，我们要中立，不要走两个极端；第二段，正方观点的合理性；第三段，反方观点的合理性；第四段，我的观点分情况而定；末段，总结。",
+    "本文逻辑结构难度较大，广大考生欣赏即可。如需模仿请参考本书第 155 页我写的范文。"
+  ],
+  "vocab": [
+    { "w": "cruel", "ph": "/ˈkruːəl/", "pos": "adj.", "zh": "残酷的" },
+    { "w": "reliance", "ph": "/rɪˈlaɪəns/", "pos": "n.", "zh": "依靠，依赖" },
+    { "w": "extreme", "ph": "/ɪkˈstriːm/", "pos": "adj.", "zh": "极端的" },
+    { "w": "alternative", "ph": "/ɔːlˈtɜːnətɪv/", "pos": "adj.", "zh": "可选择的" },
+    { "w": "conscious", "ph": "/ˈkɒnʃəs/", "pos": "adj.", "zh": "有意识的，留意的" },
+    { "w": "superior", "ph": "/suːˈpɪəriə(r)/", "pos": "adj.", "zh": "较高级的" },
+    { "w": "fur", "ph": "/fɜː(r)/", "pos": "n.", "zh": "毛皮，皮草" },
+    { "w": "overnight", "ph": "/ˌəʊvəˈnaɪt/", "pos": "adv.", "zh": "一夜之间" },
+    { "w": "alongside with", "zh": "与……一起" },
+    { "w": "in ancient times", "zh": "在古代" },
+    { "w": "be conscious of = be aware of", "zh": "留意到" },
+    { "w": "be superior to", "zh": "优越于" },
+    { "w": "look forward", "zh": "向前看" }
+  ],
+  "sentences": [
+    { "en": "In recent years, however, many have argued that using animals is both cruel and unnecessary and that we should change our reliance on them.", "zh": "然而近年来，许多人主张利用动物既残酷又无必要，我们应当改变对动物的依赖。" },
+    { "en": "In some cases though, like medicine, we should use animals for testing if it can save human lives, but only if there are no other options.", "zh": "不过在有些情况下，比如医药，如果能挽救人的生命，我们应当用动物做试验——但仅限于别无他法之时。" },
+    { "en": "Of course, it is not realistic to change our habits overnight, but it seems that doing so is part of our evolution.", "zh": "当然，一夜之间改变习惯并不现实，但这样做似乎是我们进化的一部分。" }
+  ],
+  "sourcePages": "255-257"
+}

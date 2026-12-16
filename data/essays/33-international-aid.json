@@ -1,0 +1,46 @@
+{
+  "id": 33,
+  "slug": "international-aid",
+  "category": "government",
+  "title": "国际援助",
+  "question": "Some people think that it is a moral obligation for developed countries to provide international aid to developing countries while others worry that the aid might possibly be misused by the government of the poor countries and cannot actually help the poor people to improve their living standard. What is your opinion?",
+  "questionZh": "有人认为发达国家向发展中国家提供国际援助是一种道德义务，而另一些人担心援助可能被受援国政府滥用，并不能真正帮助穷人改善生活水平。你的观点是什么？",
+  "paragraphs": [
+    { "en": "We live in an age of “haves” and “have-nots,” both individually and collectively. But what kind of obligation and responsibility do countries have to one another? Clearly this question becomes even harder to answer when considering that not all countries want aid or will use it wisely. Ultimately, I feel that wealthy nations should do what they can, not only to give aid, but to make sure that it gets used properly.", "zh": "我们生活在一个“有产者”与“无产者”并存的时代，无论从个人还是从集体来看皆是如此。但国家之间对彼此负有何种义务与责任？考虑到并非所有国家都想要援助、或会明智地使用援助，这个问题显然更难回答。归根结底，我认为富裕国家应当尽其所能，不仅要提供援助，更要确保援助得到妥善使用。" },
+    { "en": "The first reason for this is that everyone has a moral obligation to others. If we see someone hurt in the street, we help them; the same is true for countries. Those in a position of opportunity should help the less fortunate, because ultimately, everyone's interest is connected. What affects one country can affect other countries eventually.", "zh": "第一个理由是，每个人对他人都有道德义务。如果我们看到有人在街上受伤，我们会去帮他；国家之间也是如此。处于有利地位者应当帮助不幸的人，因为归根结底，所有人的利益都是相连的。影响一个国家的事情，最终也会影响其他国家。" },
+    { "en": "Of course, some people think it is not necessary to help out; that each country is responsible for its own destiny. Such people often point out that practically it is hard to guarantee that financial aid really gets to those who need it. Certainly in some nations, corrupt officials have shamelessly misused money from other countries to maintain their own power.", "zh": "当然，有人认为没有必要提供帮助，每个国家都应对自己的命运负责。这类人常常指出，实际上很难保证经济援助真正到达需要的人手中。确实，在一些国家，腐败官员厚颜无耻地滥用他国资金来维系自身权力。" },
+    { "en": "But I believe we should work toward giving aid and making more of an effort to make sure it is used properly. In fact, we have the United Nations and other organisations and I am sure they can be counted on as fair and neutral in handling such matters. Regardless, it seems fair that if money is given, there is some oversight.", "zh": "但我认为，我们应当努力提供援助，并付出更多努力确保援助得到妥善使用。事实上，我们有联合国和其他组织，我相信在处理此类事务时，它们可以被信赖为公正、中立的。无论如何，既然钱给出去，就应当有所监管，这似乎是公平的。" },
+    { "en": "To summarise, the international community has an obligation to help struggling nations, but also has a right to make sure that money is used well. By doing so, not only can the world develop more evenly, but it can also help build friendship and goodwill between nations. This is critical in a global age.", "zh": "总之，国际社会有义务帮助陷入困境的国家，但也有权确保资金得到善用。这样做，不仅能让世界发展得更加均衡，还能帮助在国家之间建立友谊与善意。在全球化的时代，这一点至关重要。" }
+  ],
+  "words": 306,
+  "commentary": [
+    "写作线索：首段，要帮助，要监管资金；第二段，各国要相互负责，各国利益是有联系的；第三段，援助资金有可能被滥用；第四段，可以监管；末段，总结。",
+    "本文整体清晰流畅，浅显易读，但也不乏精心设计之处。比如第二段第二句：If we see someone hurt in the street, we help them; the same is true for countries.（如果我们看见大街上有人受伤，我们会去帮他们；国家也应如此）本来，帮助那些需要帮助的，这是人类的天性之一，不需要讲什么大道理的。这句话体现了作者的大巧若拙、大智若愚。",
+    "而且这里出现个人和国家的类比，照应了本文开篇第一句话中的：both individually and collectively。"
+  ],
+  "vocab": [
+    { "w": "moral", "ph": "/ˈmɒrəl/", "pos": "adj.", "zh": "道德（上）的" },
+    { "w": "obligation", "ph": "/ˌɒblɪˈɡeɪʃn/", "pos": "n.", "zh": "义务" },
+    { "w": "collectively", "ph": "/kəˈlektɪvli/", "pos": "adv.", "zh": "全体地，共同地" },
+    { "w": "fortunate", "ph": "/ˈfɔːtʃənət/", "pos": "adj.", "zh": "幸运的" },
+    { "w": "destiny", "ph": "/ˈdestəni/", "pos": "n.", "zh": "命运" },
+    { "w": "guarantee", "ph": "/ˌɡærənˈtiː/", "pos": "vt.", "zh": "保证，担保" },
+    { "w": "corrupt", "ph": "/kəˈrʌpt/", "pos": "adj.", "zh": "腐败的，贪污的" },
+    { "w": "neutral", "ph": "/ˈnjuːtrəl/", "pos": "adj.", "zh": "中立的" },
+    { "w": "oversight", "ph": "/ˈəʊvəsaɪt/", "pos": "n.", "zh": "监督，监视" },
+    { "w": "critical", "ph": "/ˈkrɪtɪkl/", "pos": "adj.", "zh": "重要的，关键的" },
+    { "w": "haves and have-nots", "zh": "有产者和无产者，富人和穷人" },
+    { "w": "the less fortunate", "zh": "穷人" },
+    { "w": "help out", "zh": "帮助" },
+    { "w": "be responsible for...", "zh": "对……有责任" },
+    { "w": "make more of an effort to", "zh": "更努力地去……" },
+    { "w": "count on", "zh": "依靠，指望" },
+    { "w": "has an obligation to do sth.", "zh": "有义务去做某事" }
+  ],
+  "sentences": [
+    { "en": "Such people often point out that practically it is hard to guarantee that financial aid really gets to those who need it.", "zh": "这类人常常指出，实际上很难保证经济援助真正到达需要的人手中。" },
+    { "en": "Ultimately, I feel that wealthy nations should do what they can, not only to give aid, but to make sure that it gets used properly.", "zh": "归根结底，我认为富裕国家应当尽其所能，不仅要提供援助，更要确保援助得到妥善使用。" },
+    { "en": "By doing so, not only can the world develop more evenly, but it can also help build friendship and goodwill between nations.", "zh": "这样做，不仅能让世界发展得更加均衡，还能帮助在国家之间建立友谊与善意。" }
+  ],
+  "sourcePages": "277-280"
+}

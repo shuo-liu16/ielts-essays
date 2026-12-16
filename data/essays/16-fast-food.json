@@ -1,0 +1,43 @@
+{
+  "id": 16,
+  "slug": "fast-food",
+  "category": "culture",
+  "title": "快餐食品",
+  "question": "In many countries, traditional foods are being replaced by international fast foods. This is having a negative effect on both families and societies. To what extent do you agree or disagree?",
+  "questionZh": "在许多国家，传统食物正被国际快餐取代。这对家庭和社会都产生了负面影响。你在多大程度上同意或不同意？",
+  "paragraphs": [
+    { "en": "It has been said that the McDonalds' logo is the most universally recognised symbol. Huge fast food chains have spread to all corners of the earth as a result of a global society. They are especially popular with young people and children, but is this a positive development? When weighing the pros and cons, it becomes clear that while they have some benefits, the negatives clearly outweigh them.", "zh": "据说麦当劳的标志是全世界最广为人知的符号。在全球化的推动下，庞大的快餐连锁店已蔓延到地球的每一个角落。它们在年轻人和儿童中尤其受欢迎，但这是积极的发展吗？权衡利弊便会发现：尽管它们有一些好处，坏处却明显大于好处。" },
+    { "en": "First of all, it is widely known that fast foods tend to be less healthy than home-cooked meals. Fast foods use lots of sugar, salt and artificial ingredients, all of which have a negative impact on our health. Just look at all of the overweight people in countries with fast food restaurants and you will see all the proof you need.", "zh": "首先，众所周知，快餐往往不如家常饭菜健康。快餐使用大量糖、盐和人造成分，所有这些都对我们的健康有负面影响。只要看看那些有快餐店的国家里比比皆是的超重人群，你就能看到所需要的全部证据。" },
+    { "en": "Furthermore, fast foods have a negative impact on society because they often replace traditional foods and local culture. When people travel abroad they usually want to do as the Romans do and try the local food; how unfortunate if there is no local food left to try. In my hometown, Beijing, local snacks and cuisine have become harder to find as KFC, Pizza Hut and others have gradually taken over.", "zh": "此外，快餐对社会有负面影响，因为它们常常取代传统食物与本土文化。人们出国旅行时，通常想入乡随俗、尝尝当地美食；倘若已经没有本地食物可尝，那该多么遗憾。在我的家乡北京，随着肯德基、必胜客等逐渐占据市场，当地小吃与菜肴已越来越难觅踪影。" },
+    { "en": "To be fair, however, fast food is popular for a reason. Usually such chains are very clean and have a comfortable environment. Also, they are very standardised so no matter where you go, you know what you are getting, which is convenient. But still, the cons are far greater.", "zh": "不过，平心而论，快餐受欢迎是有原因的。这类连锁店通常非常干净，环境舒适。而且它们高度标准化，无论你走到哪里，都知道自己会吃到什么，十分便利。但即便如此，弊仍然远大于利。" },
+    { "en": "At present, fast food has a bad reputation because of health reasons and its influence on traditional culture. Perhaps in the future if fast food can be more nutritious and be more local it will be more widely accepted and have a positive influence. Until then, we should consume less.", "zh": "目前，由于健康原因及其对传统文化的影响，快餐名声不佳。或许将来，如果快餐能更有营养、更具本地特色，它会被更广泛地接受并产生积极影响。在那之前，我们应当少吃为妙。" }
+  ],
+  "words": 298,
+  "commentary": [
+    "写作线索：首段，快餐弊大于利；第二段，和 home-cooked meals（家里的饭菜）相比不健康；第三段，削弱 the local food（本地传统饮食文化）；第四段，让步，讲好处；末段，总结。",
+    "结构清晰标准，易于模仿。第四段快餐食品的好处还可以加一条经典原因：快餐的“快”字，符合当代白领的快节奏工作生活方式。另外该段最后一句可成为模板句，考生可背诵。"
+  ],
+  "vocab": [
+    { "w": "symbol", "ph": "/ˈsɪmbl/", "pos": "n.", "zh": "符号，象征" },
+    { "w": "chain", "ph": "/tʃeɪn/", "pos": "n.", "zh": "连锁店" },
+    { "w": "artificial", "ph": "/ˌɑːtɪˈfɪʃl/", "pos": "adj.", "zh": "人造的" },
+    { "w": "ingredient", "ph": "/ɪnˈɡriːdiənt/", "pos": "n.", "zh": "成分，因素，配料" },
+    { "w": "snack", "ph": "/snæk/", "pos": "n.", "zh": "小吃" },
+    { "w": "cuisine", "ph": "/kwɪˈziːn/", "pos": "n.", "zh": "烹饪，菜肴" },
+    { "w": "standardised", "ph": "/ˈstændədaɪzd/", "pos": "adj.", "zh": "标准化的" },
+    { "w": "convenient", "ph": "/kənˈviːniənt/", "pos": "adj.", "zh": "便利的" },
+    { "w": "nutritious", "ph": "/njuˈtrɪʃəs/", "pos": "adj.", "zh": "有营养的" },
+    { "w": "home-cooked meals", "zh": "家里做的饭菜" },
+    { "w": "have a negative impact on", "zh": "对……有负面影响" },
+    { "w": "take over", "zh": "取代" },
+    { "w": "to be fair", "zh": "公正地说" },
+    { "w": "at present", "zh": "目前" },
+    { "w": "have a positive influence", "zh": "有好的影响" }
+  ],
+  "sentences": [
+    { "en": "When weighing the pros and cons, it becomes clear that while they have some benefits, the negatives clearly outweigh them.", "zh": "权衡利弊便会发现：尽管它们有一些好处，坏处却明显大于好处。" },
+    { "en": "When people travel abroad they usually want to do as the Romans do and try the local food; how unfortunate if there is no local food left to try.", "zh": "人们出国旅行时，通常想入乡随俗、尝尝当地美食；倘若已经没有本地食物可尝，那该多么遗憾。" },
+    { "en": "But still, the cons are far greater.", "zh": "但即便如此，弊仍然远大于利。" }
+  ],
+  "sourcePages": "239-241"
+}

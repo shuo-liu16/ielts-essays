@@ -1,0 +1,45 @@
+{
+  "id": 32,
+  "slug": "defence-spending",
+  "category": "government",
+  "title": "国防经费",
+  "question": "Many countries have spent vast sums of money on armament for the sake of self-defense. Some people think they should spend money helping reduce poverty and other issues rather than on weapons. To what extent do you agree or disagree?",
+  "questionZh": "许多国家为自卫在军备上花费巨资。有人认为这些钱应当用于帮助减少贫困和其他问题，而不是购买武器。你在多大程度上同意或不同意？",
+  "paragraphs": [
+    { "en": "Every country spends some money on self-defense and its military; it is only natural. But the important consideration is how much money should be spent? Some people think that countries should spend less on the military and more helping to reduce the gap between rich and poor. My view is that each country needs to pay attention to both and find the proper balance.", "zh": "每个国家都会在自卫与军事上花一些钱，这再自然不过。但重要的考量是：应当花多少钱？有人认为各国应减少军费开支，把更多资金用于帮助缩小贫富差距。我的看法是，每个国家都需要兼顾两者，并找到恰当的平衡。" },
+    { "en": "Every country needs to maintain its borders and protect its people. This seems like a no-brainer. Naturally, some countries which are geographically large and share borders with many countries will need to spend more on its military budget, while others can spend less. We should also remember that the military not only can be used in self-defense, but also is important in domestic emergencies and natural disasters.", "zh": "每个国家都需要守卫边疆、保护人民。这似乎是显而易见的事。自然，一些幅员辽阔、与多国接壤的国家需要在军事预算上投入更多，而其他国家可以少花一些。我们还应当记住，军队不仅可用于自卫，在国内突发事件和自然灾害中同样重要。" },
+    { "en": "This is not to say, however, that we should neglect other important social issues. For a country to be stable and balanced, governments should also do what it can to narrow the gap between rich and poor as well as investing in other social programmes. Sometimes the biggest threat is not from other countries, but from social inequality. Government must take a balanced approach to spending its funds.", "zh": "然而，这并不是说我们应当忽视其他重要社会问题。一个国家要稳定、均衡，政府也应尽其所能缩小贫富差距，并投资于其他社会福利项目。有时最大的威胁并非来自他国，而是来自社会不平等。政府必须采取平衡的方式来使用资金。" },
+    { "en": "In fact, there are many countries which do a good job of balancing spending on social programmes and self-defense, like many European countries for example. Another possibility to consider is for countries to form an alliance so they can share the cost of self-defense. By doing so, they will have more to spend on other areas.", "zh": "事实上，有许多国家在平衡社会福利开支与国防开支方面做得很好，例如许多欧洲国家。另一个可以考虑的途径，是各国结成联盟，共同分摊国防费用。这样一来，它们就能把更多资金投入到其他领域。" },
+    { "en": "So in the end, each country must strike a balance between dealing with international and domestic threats. Hopefully one day we will live in a more peaceful time and we will not need to spend anything on self-defense. Until then, we should aim for a reasonable middle ground.", "zh": "所以归根结底，每个国家都必须在应对国际与国内威胁之间取得平衡。希望有一天，我们能生活在一个更加和平的时代，不再需要为自卫花一分钱。在那之前，我们应当力求找到一个合理的中间立场。" }
+  ],
+  "words": 303,
+  "commentary": [
+    "写作线索：首段，考虑国情不同；第二段，国防经费的重要性；第三段，攘外必先安内；第四段，一种比较好的模式；末段总结，美好愿景。",
+    "本文有极高的思想价值，文中对每段中心观点的支持、解释和举例都十分妥帖，可以说是针针见血，拳拳到肉，让人信服。比如第二段谈到国防经费的重要性，举例一些国家边境线长，并和多个国家接壤，那显然边防问题就会比较重要和复杂；而且军队在应对国内突发事件和自然灾害时会做出贡献。第三段中提到要让国家安全稳定，有时最大的危险不是来自外国，而是内部——社会的不公平。第四段举例欧洲的一些国家成立军事联盟，共同分摊国防费用，这样各国有更多的资金投入在经济建设上。文章最后勾勒出世界大同，地球联邦，国防一词成为历史的和平美好愿景。",
+    "读完本文，感叹世事洞明皆学问。"
+  ],
+  "vocab": [
+    { "w": "armament", "ph": "/ˈɑːməmənt/", "pos": "n.", "zh": "军备" },
+    { "w": "self-defense", "ph": "/ˌself dɪˈfens/", "pos": "n.", "zh": "正当防卫，自卫" },
+    { "w": "military", "ph": "/ˈmɪlətri/", "pos": "n.", "zh": "军队" },
+    { "w": "no-brainer", "ph": "/ˈnəʊ breɪnə(r)/", "pos": "n.", "zh": "众所周知的问题（显而易见的事）" },
+    { "w": "neglect", "ph": "/nɪˈɡlekt/", "pos": "vt.", "zh": "忽视" },
+    { "w": "threat", "ph": "/θret/", "pos": "n.", "zh": "威胁" },
+    { "w": "inequality", "ph": "/ˌɪnɪˈkwɒləti/", "pos": "n.", "zh": "不平等" },
+    { "w": "alliance", "ph": "/əˈlaɪəns/", "pos": "n.", "zh": "联盟，联合" },
+    { "w": "strike", "ph": "/straɪk/", "pos": "vt.", "zh": "达到" },
+    { "w": "pay attention to", "zh": "关注" },
+    { "w": "share sth. with sb.", "zh": "和某人分享某物" },
+    { "w": "do a good job of...", "zh": "在……做得不错" },
+    { "w": "narrow the gap between rich and poor", "zh": "缩小贫富间差距" },
+    { "w": "strike a balance between... and...", "zh": "达到两者间的平衡" },
+    { "w": "aim for", "zh": "力求" },
+    { "w": "middle ground", "zh": "中间立场" }
+  ],
+  "sentences": [
+    { "en": "We should also remember that the military not only can be used in self-defense, but also is important in domestic emergencies and natural disasters.", "zh": "我们还应当记住，军队不仅可用于自卫，在国内突发事件和自然灾害中同样重要。" },
+    { "en": "Sometimes the biggest threat is not from other countries, but from social inequality.", "zh": "有时最大的威胁并非来自他国，而是来自社会不平等。" },
+    { "en": "For a country to be stable and balanced, governments should also do what it can to narrow the gap between rich and poor as well as investing in other social programmes.", "zh": "一个国家要稳定、均衡，政府也应尽其所能缩小贫富差距，并投资于其他社会福利项目。" }
+  ],
+  "sourcePages": "275-277"
+}

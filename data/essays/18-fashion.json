@@ -1,0 +1,45 @@
+{
+  "id": 18,
+  "slug": "fashion",
+  "category": "culture",
+  "title": "流行时尚",
+  "question": "In modern society, fashion is becoming more highly valued in people's choice of clothes. Why? Do you think it is a positive or negative development?",
+  "questionZh": "在现代社会，人们在选择衣着时越来越看重时尚。为什么？你认为这是积极的发展还是消极的发展？",
+  "paragraphs": [
+    { "en": "It seems that in recent years more and more people, especially in urban areas, are dressing more stylishly. Nowadays it is not uncommon to see people walking around in brand name clothes and sunglasses like celebrities. But why is this happening and is it a positive development? Personally I feel that whether it is good or bad depends on the individual's attitude.", "zh": "近年来，似乎越来越多的人——尤其是城市居民——穿着越发讲究时髦。如今，看到人们像名人一样身穿名牌服装、戴着墨镜走在街上，已屡见不鲜。但为什么会这样？这是积极的发展吗？我个人认为，它是好是坏取决于个人的态度。" },
+    { "en": "The cause of this fashion obsession surely is connected to movies and pop culture. In today's society, we are constantly seeing images of attractive movies stars and MTV videos with pop icons wearing the most recent styles. To some extent, and perhaps even subconsciously, this affects our own behaviour as we imitate what we see.", "zh": "这种对时尚的痴迷，其原因必然与电影和流行文化有关。在当今社会，我们不断看到魅力四射的电影明星和 MTV 音乐录影带中的流行偶像身穿最新款式的形象。在某种程度上，甚至也许是下意识地，这影响着我们自身的行为，因为我们会模仿所见之物。" },
+    { "en": "On one level, being fashionable is quite healthy. It is natural for us to want to look good, because if we look good we feel good about ourselves. Especially in today's world of work and relationships, it is important to have good self-esteem and be confident. Looking good can help us achieve that.", "zh": "从一方面看，追求时尚相当健康。想要外表好看是人之常情，因为如果看起来精神，我们就会对自己感觉良好。尤其在当今的职场与人际关系中，拥有良好的自尊与自信十分重要。得体的外表能帮助我们做到这一点。" },
+    { "en": "But from another angle, being too fashion-conscious has its problems. Sometimes people end up obsessing about buying the most expensive things and look down upon others who cannot afford them. Such people become superficial and often do not pay enough attention to the important things in life, like friendship and being a good person.", "zh": "但从另一个角度看，过度在意时尚也有问题。有时人们最终痴迷于购买最昂贵的东西，并瞧不起买不起的人。这样的人会变得肤浅，往往对生活中真正重要的事情——比如友谊、做一个好人——关注不够。" },
+    { "en": "So in the end, each person has to find the right balance regarding how fashionable to be. There is nothing wrong with looking good and feeling good; in fact it is human. But we must also be sure not to dwell on it so much.", "zh": "所以归根结底，每个人都必须在“要多时尚”这件事上找到恰当的平衡。外表好看、感觉良好并没有错；事实上这正是人之常情。但我们也必须确保不要过分沉溺其中。" }
+  ],
+  "words": 269,
+  "commentary": [
+    "写作线索：首段，引出现象并表态；第二段，回答第一个问题 why；第三段，positive；第四段，negative；末段，总结。",
+    "本文清新自然，没有大道理，很多小常识。比如第三段第二句：It is natural for us to want to look good, because if we look good we feel good about ourselves. 好作文不是高难词汇的堆砌。最简单的词汇也可以直指人心，赢得读者共鸣。"
+  ],
+  "vocab": [
+    { "w": "stylishly", "ph": "/ˈstaɪlɪʃli/", "pos": "adv.", "zh": "时髦地" },
+    { "w": "celebrity", "ph": "/səˈlebrəti/", "pos": "n.", "zh": "名人，名流" },
+    { "w": "obsession", "ph": "/əbˈseʃn/", "pos": "n.", "zh": "迷住，迷恋" },
+    { "w": "pop", "ph": "/pɒp/", "pos": "adj.", "zh": "流行的，通俗的" },
+    { "w": "icon", "ph": "/ˈaɪkɒn/", "pos": "n.", "zh": "偶像，图标" },
+    { "w": "subconsciously", "ph": "/ˌsʌbˈkɒnʃəsli/", "pos": "adv.", "zh": "下意识地" },
+    { "w": "imitate", "ph": "/ˈɪmɪteɪt/", "pos": "v.", "zh": "模仿" },
+    { "w": "fashionable", "ph": "/ˈfæʃnəbl/", "pos": "adj.", "zh": "流行的，时髦的" },
+    { "w": "self-esteem", "ph": "/ˌself ɪˈstiːm/", "pos": "n.", "zh": "自尊" },
+    { "w": "superficial", "ph": "/ˌsuːpəˈfɪʃl/", "pos": "adj.", "zh": "肤浅的" },
+    { "w": "depend on", "zh": "取决于" },
+    { "w": "be connected to", "zh": "和有联系" },
+    { "w": "to some extent", "zh": "某种程度上" },
+    { "w": "from another angle", "zh": "从另一方面看" },
+    { "w": "look down upon", "zh": "瞧不起" },
+    { "w": "pay attention to", "zh": "关注" },
+    { "w": "dwell on", "zh": "仔细研究（文中指过分纠结于）" }
+  ],
+  "sentences": [
+    { "en": "Nowadays it is not uncommon to see people walking around in brand name clothes and sunglasses like celebrities.", "zh": "如今，看到人们像名人一样身穿名牌服装、戴着墨镜走在街上，已屡见不鲜。" },
+    { "en": "Personally I feel that whether it is good or bad depends on the individual's attitude.", "zh": "我个人认为，它是好是坏取决于个人的态度。" },
+    { "en": "Especially in today's world of work and relationships, it is important to have good self-esteem and be confident.", "zh": "尤其在当今的职场与人际关系中，拥有良好的自尊与自信十分重要。" }
+  ],
+  "sourcePages": "244-246"
+}

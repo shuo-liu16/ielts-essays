@@ -1,0 +1,42 @@
+{
+  "id": 17,
+  "slug": "modern-architecture",
+  "category": "culture",
+  "title": "建筑风格",
+  "question": "Modern buildings are appearing in large numbers but some people believe that we should build our buildings in traditional styles. To what extent do you agree or disagree?",
+  "questionZh": "现代建筑大量涌现，但有人认为我们应当以传统风格建造房屋。你在多大程度上同意或不同意？",
+  "paragraphs": [
+    { "en": "In recent years, an interesting trend has emerged. Countries with long histories and rich cultures have been modernising the quickest, especially in terms of architecture. Many have criticised this as not respecting traditional culture. While traditional architecture should be protected, however, I feel it is not necessary to stop building modern structures as we move forward.", "zh": "近年来出现了一个耐人寻味的趋势：历史悠久的文明古国恰恰是现代化最快的国家，在建筑方面尤其如此。许多人批评这是对传统文化的不尊重。然而，尽管传统建筑应当受到保护，我认为在向前迈进的过程中，并没有必要停止建造现代建筑。" },
+    { "en": "One reason for this is that modern buildings are more practical and comfortable to live and work in. While traditional buildings might look nice from the outside, they are often not very user-friendly. Modern buildings usually have lots of windows and light and are clean and energy efficient. Surely this will make those inside them happier.", "zh": "原因之一在于，现代建筑在居住和工作上更实用、更舒适。传统建筑外观或许漂亮，但往往并不怎么方便使用。现代建筑通常窗多、采光好，干净又节能。这无疑会让身处其中的人更舒心。" },
+    { "en": "Another point to consider is that modern buildings will give a good impression to those visiting from abroad. Consider Beijing during the Olympics, for example. Many foreigners were surprised to see all of the stunning new building designs. In the long run, this will probably attract more business and tourists to the country.", "zh": "另一点需要考虑的是，现代建筑能给外国来客留下良好印象。以奥运会期间的北京为例，许多外国人对那些令人惊艳的新建筑设计感到惊讶。从长远看，这可能会为国家吸引更多商业机会与游客。" },
+    { "en": "Of course, traditional architecture still has its value. Everyone loves visiting famous historical places and admiring architectural styles from throughout history. We should protect and appreciate such places for future generations, but at the same time, we do not have to live in the past.", "zh": "当然，传统建筑仍有其价值。人人都喜欢参观著名历史古迹，欣赏历史上各个时期的建筑风格。我们应当为后代保护并珍视这些地方，但与此同时，我们也不必活在过去。" },
+    { "en": "Ultimately, each city needs to find its own balance between “old” and “new” when it comes to building styles, but modern buildings are for sure a positive thing. After all, if we do not continue to explore new building styles we won't be able to let future generations know what our period of history was like.", "zh": "归根结底，在建筑风格上，每座城市都需要在“旧”与“新”之间找到自己的平衡，但现代建筑无疑是积极的。毕竟，如果我们不继续探索新的建筑风格，就无法让后代知道我们这一阶段的历史是什么样的。" }
+  ],
+  "words": 264,
+  "commentary": [
+    "写作线索：首段，现代建筑必要；第二段，现代建筑的实用性和舒适性；第三段，代表城市现代化；第四段，让步，传统建筑的价值；末段，总结。",
+    "文中第三段的观点不够有力。其实现代建筑的优点直接分实用性和舒适性两个段落来重点阐述即可。比如实用性，现代化都市人口密度比以前大，摩天大楼（skyscraper）提高了城市土地的使用效率。",
+    "本文末句很有趣味，再仔细读读：After all, if we do not continue to explore new building styles we won't be able to let future generations know what our period of history was like.（毕竟，如果我们不继续开发新的建筑风格，我们就不能让后代知道我们这一阶段的历史是什么样的。）历史是相对的，对于我们的子孙来说，我们现在的现代化建筑将成为他们眼里的古代建筑。"
+  ],
+  "vocab": [
+    { "w": "emerge", "ph": "/ɪˈmɜːdʒ/", "pos": "vi.", "zh": "显现出来" },
+    { "w": "architecture", "ph": "/ˈɑːkɪtektʃə(r)/", "pos": "n.", "zh": "建筑物" },
+    { "w": "practical", "ph": "/ˈpræktɪkl/", "pos": "adj.", "zh": "实用的" },
+    { "w": "user-friendly", "ph": "/ˌjuːzə ˈfrendli/", "pos": "adj.", "zh": "用户友好的，方便用户使用的" },
+    { "w": "stunning", "ph": "/ˈstʌnɪŋ/", "pos": "adj.", "zh": "足以使人晕倒的，极好的" },
+    { "w": "admire", "ph": "/ədˈmaɪə(r)/", "pos": "v.", "zh": "赞美，钦佩，羡慕" },
+    { "w": "ultimately", "ph": "/ˈʌltɪmətli/", "pos": "adv.", "zh": "最后" },
+    { "w": "in terms of", "zh": "在……方面" },
+    { "w": "move forward", "zh": "前进" },
+    { "w": "in the long run", "zh": "从长远看" },
+    { "w": "for sure", "zh": "确实" },
+    { "w": "after all", "zh": "毕竟" },
+    { "w": "let sb. do sth.", "zh": "让某人做某事" }
+  ],
+  "sentences": [
+    { "en": "In recent years, an interesting trend has emerged.", "zh": "近年来出现了一个耐人寻味的趋势。" },
+    { "en": "One reason for this is that modern buildings are more practical and comfortable to live and work in.", "zh": "原因之一在于，现代建筑在居住和工作上更实用、更舒适。" },
+    { "en": "After all, if we do not continue to explore new building styles we won't be able to let future generations know what our period of history was like.", "zh": "毕竟，如果我们不继续探索新的建筑风格，就无法让后代知道我们这一阶段的历史是什么样的。" }
+  ],
+  "sourcePages": "241-243"
+}

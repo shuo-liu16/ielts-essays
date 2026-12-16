@@ -1,0 +1,44 @@
+{
+  "id": 29,
+  "slug": "housing-shortage",
+  "category": "government",
+  "title": "住房短缺",
+  "question": "Housing shortages in big cities can have severe consequences. Only government action can solve this problem. To what extent do you agree or disagree?",
+  "questionZh": "大城市的住房短缺可能带来严重后果。只有政府行动才能解决这一问题。你在多大程度上同意或不同意？",
+  "paragraphs": [
+    { "en": "Nowadays in big cities all over the world it is not uncommon to hear people complain about the cost of housing. It seems that real estate markets are often out of control and consumers have no say in the matter. As housing is a basic need, governments need to step in to protect consumer rights and make sure the markets are fair.", "zh": "如今，在全世界的大城市里，听到人们抱怨住房成本高已不稀奇。房地产市场似乎常常失控，消费者在这件事上没有发言权。由于住房是一项基本需求，政府需要介入，保护消费者权益，确保市场公平。" },
+    { "en": "Let us begin by considering the current financial crisis in America. This was partly caused by a real estate bubble. When housing prices go up, people think it's a quick way to get rich and they borrow more money than they should. When the prices fall, they owe more than the house is worth.", "zh": "先来看看美国当前的金融危机。它部分是由房地产泡沫造成的。当房价上涨时，人们认为这是一条快速致富的捷径，于是借入超过自身承受能力的钱。而当价格下跌时，他们欠的钱就超过了房子本身的价值。" },
+    { "en": "Also consider that in any city there are many people with low and medium incomes. How can such people be expected to buy expensive real estate when their salaries are not all high? Clearly governments should step in and set reasonable limits on prices so that not only the super rich can afford to live in cities.", "zh": "再想想，任何城市都有许多中低收入者。当他们的薪水并不都高时，怎么能指望他们买得起昂贵的房产？显然，政府应当介入，对价格设定合理限制，这样才不至于只有超级富豪才住得起城市。" },
+    { "en": "If governments do not act, the consequences could be severe. If the trend continues then eventually people will stop moving to cities or only the rich will live there and both of these are unrealistic. It takes all types of people to make up a city and all people deserve affordable housing.", "zh": "如果政府不采取行动，后果可能很严重。若这一趋势持续下去，最终人们将不再迁入城市，或者只有富人住在那里，而这两种情形都不现实。一座城市需要各种各样的人来构成，所有人都应当享有负担得起的住房。" },
+    { "en": "So finally the responsibility rests with government to place reasonable controls on the real estate market. Housing should be a basic human right, like food and water, but if government does not act soon, it will be a privilege only for the rich. What a shame that would be!", "zh": "所以归根结底，责任在于政府，要对房地产市场实施合理的管控。住房应当像食物和水一样，是一项基本人权；但如果政府不尽快行动，它将成为富人独享的特权。那将是多么可悲的事！" }
+  ],
+  "words": 273,
+  "commentary": [
+    "写作线索：首段，政府应干预；第二段，房地产泡沫导致金融危机；第三段，人们买不起房，政府要干预；第四段，如果政府不作为的后果；末段，总结。",
+    "2009 年中国最火爆的电视连续剧叫《蜗居》：很多青年人因为买不起房而无限推后结婚的时间；“房奴”这个词已成为褒义（在高房价下很多人首付都不够，连成为“房奴”的资格都没有）；我个人极度赞成题目观点，哪怕题目中有 only 这样的绝对化单词。",
+    "因为土地供应（land supply）、银行利率（interest rate）、城市规划（city plan）、住房政策制定（housing policy）等权力都在政府手中。政府当然对住房问题负最大的责任。",
+    "同时，本文末段第二句说得很好：住房、医疗、水、食物、自由言论等，都属于基本人权（basic human rights）。"
+  ],
+  "vocab": [
+    { "w": "housing", "ph": "/ˈhaʊzɪŋ/", "pos": "n.", "zh": "住宅，住房" },
+    { "w": "bubble", "ph": "/ˈbʌbl/", "pos": "n.", "zh": "泡沫" },
+    { "w": "medium", "ph": "/ˈmiːdiəm/", "pos": "adj.", "zh": "中间的，中等的" },
+    { "w": "severe", "ph": "/sɪˈvɪə(r)/", "pos": "adj.", "zh": "严重的，严峻的" },
+    { "w": "eventually", "ph": "/ɪˈventʃuəli/", "pos": "adv.", "zh": "最终" },
+    { "w": "unrealistic", "ph": "/ˌʌnrɪəˈlɪstɪk/", "pos": "adj.", "zh": "不切实际的" },
+    { "w": "shame", "ph": "/ʃeɪm/", "pos": "n.", "zh": "羞耻，羞愧" },
+    { "w": "complain about", "zh": "抱怨" },
+    { "w": "real estate", "zh": "房地产" },
+    { "w": "out of control", "zh": "失去控制" },
+    { "w": "step in", "zh": "插手帮助，干预" },
+    { "w": "financial crisis", "zh": "金融危机" },
+    { "w": "make up", "zh": "弥补，构成" },
+    { "w": "place reasonable controls on...", "zh": "对……实施合理的控制" }
+  ],
+  "sentences": [
+    { "en": "It seems that real estate markets are often out of control and consumers have no say in the matter.", "zh": "房地产市场似乎常常失控，消费者在这件事上没有发言权。" },
+    { "en": "Clearly governments should step in and set reasonable limits on prices so that not only the super rich can afford to live in cities.", "zh": "显然，政府应当介入，对价格设定合理限制，这样才不至于只有超级富豪才住得起城市。" },
+    { "en": "It takes all types of people to make up a city and all people deserve affordable housing.", "zh": "一座城市需要各种各样的人来构成，所有人都应当享有负担得起的住房。" }
+  ],
+  "sourcePages": "268-270"
+}

@@ -1,0 +1,45 @@
+{
+  "id": 26,
+  "slug": "mobile-phones",
+  "category": "technology",
+  "title": "科技产品",
+  "question": "There are social, medical and technical problems associated with the use of mobile phones. What forms do they take? Do you agree that the problems outweigh the benefits of the mobile phone?",
+  "questionZh": "使用手机带来了一些社会、医疗和技术方面的问题。它们具体表现为什么形式？你是否同意这些问题超过了手机带来的好处？",
+  "paragraphs": [
+    { "en": "We live in an information age, an age of communication and connections. Perhaps the best symbol of all this technology is the mobile phone. Almost everyone has one and most people would be lost in their daily routine without it. However, some have suggested that it causes medical problems and should be limited. But this tiny little tool is just too important to get rid of.", "zh": "我们生活在一个信息时代，一个沟通与连接的时代。也许这一切技术最好的象征就是手机。几乎人人一部，没有它，大多数人在日常事务中就会茫然失措。然而，有人提出它会引起健康问题，应当加以限制。但这个小小工具实在太重要了，无法舍弃。" },
+    { "en": "The advantages of using mobile phones are immense. For business and commerce they allow companies to stay in touch with clients, employers with employees and so on. Now people can work outside the office and never be out of the information loop. In fact it would be hard to imagine working without one.", "zh": "使用手机的好处是巨大的。在商业贸易中，手机让公司能与客户保持联系，让雇主能与员工保持联系，等等。如今人们可以在办公室之外工作，而不会脱离信息循环。事实上，很难想象没有手机该如何工作。" },
+    { "en": "Furthermore, parents can have peace of mind with their kids by giving them a mobile phone. Now when they are at school or playing with a friend, they are only a phone call away. This is also true for anyone who has an emergency to report or is in danger. Mobiles can literally be a lifesaver.", "zh": "此外，给孩子配一部手机，父母便能安心。如今孩子在学校或与朋友玩耍时，只需一个电话就能联系上。对任何需要报告紧急情况或身处危险的人来说也是如此。手机真能成为救命稻草。" },
+    { "en": "The flipside though is that some people have reported medical issues like heart and brain problems. I am not an expert on these issues but my impression is that if they were proven to be dangerous, governments would not allow them to be sold, or would at least have tougher safety standards.", "zh": "然而另一面是，有人报告了心脏和大脑问题等健康隐患。我并非这些问题的专家，但我的印象是：如果它们被证明是危险的，政府就不会允许它们销售，或者至少会制定更严格的安全标准。" },
+    { "en": "In a nutshell, mobile phones are just too essential to our daily lives. If in the future it is shown that they cause damage to one's health, then I am confident that laws will be passed requiring them to be safe. But for now, the pros clearly outweigh the cons.", "zh": "简言之，手机对我们的日常生活实在太重要了。如果将来有证据表明它们会损害健康，那么我相信会通过法律要求它们确保安全。但就目前而言，利显然大于弊。" }
+  ],
+  "words": 277,
+  "commentary": [
+    "写作线索：首段，手机重要；第二段，工作中；第三段，家庭中；第四段，让步，弊端；末段，总结。",
+    "题目看似容易，其实有难点。回头看第一问中有个 they，指代的是第一句中的 social, medical and technical problems，所以在论证的时候一定要提到相关问题。",
+    "本文第四段谈问题的表现形式，但只提及了 medical issues，略显单薄。最好再加一句，提一提其他社会问题，比如：照相手机（camera phones）随时随地可侵犯个人隐私；工作和家庭时间的界限被模糊（unclear），因为老板可 24 小时给你电话；垃圾短信（junk text message）让人烦等。"
+  ],
+  "vocab": [
+    { "w": "symbol", "ph": "/ˈsɪmbl/", "pos": "n.", "zh": "符号，象征" },
+    { "w": "routine", "ph": "/ruːˈtiːn/", "pos": "n.", "zh": "日常事务" },
+    { "w": "tiny", "ph": "/ˈtaɪni/", "pos": "adj.", "zh": "微小的" },
+    { "w": "immense", "ph": "/ɪˈmens/", "pos": "adj.", "zh": "极大的，巨大的" },
+    { "w": "loop", "ph": "/luːp/", "pos": "n.", "zh": "循环" },
+    { "w": "emergency", "ph": "/ɪˈmɜːdʒənsi/", "pos": "n.", "zh": "紧急情况" },
+    { "w": "literally", "ph": "/ˈlɪtərəli/", "pos": "adv.", "zh": "照字面意义，简直，真正地" },
+    { "w": "lifesaver", "ph": "/ˈlaɪfseɪvə(r)/", "pos": "n.", "zh": "救生者" },
+    { "w": "confident", "ph": "/ˈkɒnfɪdənt/", "pos": "adj.", "zh": "自信的" },
+    { "w": "an information age", "zh": "信息时代" },
+    { "w": "be lost in", "zh": "迷失在……" },
+    { "w": "get rid of", "zh": "摆脱，抛弃" },
+    { "w": "stay in touch with", "zh": "和……保持联系" },
+    { "w": "in danger", "zh": "处于危险中" },
+    { "w": "In a nutshell", "zh": "简言之" },
+    { "w": "cause damage to one's health", "zh": "对人的健康造成危害" }
+  ],
+  "sentences": [
+    { "en": "We live in an information age, an age of communication and connections.", "zh": "我们生活在一个信息时代，一个沟通与连接的时代。" },
+    { "en": "But this tiny little tool is just too important to get rid of.", "zh": "但这个小小工具实在太重要了，无法舍弃。" },
+    { "en": "In fact it would be hard to imagine working without one.", "zh": "事实上，很难想象没有手机该如何工作。" }
+  ],
+  "sourcePages": "261-263"
+}

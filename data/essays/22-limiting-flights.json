@@ -1,0 +1,42 @@
+{
+  "id": 22,
+  "slug": "limiting-flights",
+  "category": "environment",
+  "title": "减少航班",
+  "question": "Long distance flights use more fuel than cars and pollute the environment. We should discourage non-essential flight instead of limiting the use of the car. To what extent do you agree or disagree?",
+  "questionZh": "长途飞行比汽车消耗更多燃料，也污染环境。我们应当劝阻非必要的飞行，而不是限制汽车的使用。你在多大程度上同意或不同意？",
+  "paragraphs": [
+    { "en": "Every day, thousands of planes take to the skies, transporting people all over the world. In the process though, these huge planes use massive amounts of fuel and greatly add to global warming and pollution. Discouraging non-essential flight is a good idea, but not at the expense of limiting use of the car. Surely we can cut back on both.", "zh": "每天，成千上万架飞机飞上天空，把人们运送到世界各地。然而在此过程中，这些庞大的飞机消耗大量燃料，大大加剧了全球变暖与污染。劝阻非必要飞行是个好主意，但不能以限制汽车使用为代价。我们完全可以两者都削减。" },
+    { "en": "Travelling by planes has truly made our world feel a lot smaller, but not all travel is necessary. For example, already, technology and the Internet in particular, have meant that business people do not always have to travel across countries and continents to meet face to face. Now they can meet online and do more business without leaving a carbon footprint.", "zh": "乘飞机出行确实让世界显得小了许多，但并非所有旅行都是必要的。例如，技术——尤其是互联网——已经意味着商务人士不必总是跨越国家和大陆面对面会晤。现在他们可以在线开会、做更多生意，而不留下碳足迹。" },
+    { "en": "Consider other people who travel a lot: tourists. With countless TV shows and movies and books about various travel destinations, perhaps in the future not everyone will feel the need to actually travel there in person. Maybe in the near future we will be able to go places “virtually” with computer aids that give us a realistic experience.", "zh": "再看看另一类经常出行的人：游客。关于各个旅游目的地的电视节目、电影和书籍数不胜数，也许将来并非人人都觉得有必要亲自去那里旅行。也许在不久的将来，借助能带来逼真体验的电脑设备，我们就能“虚拟地”游览各地。" },
+    { "en": "Of course, by limiting flights it does not mean that we should drive more. As with the reasons above, technology will make it easier for more people to work remotely. We will be able to do more without leaving our homes if we want to. Of course we should still travel and get out, but we will not need to as much.", "zh": "当然，限制航班并不意味着我们应当多开车。出于上面同样的理由，技术会让更多人更容易地远程工作。只要愿意，我们不离开家门就能做更多的事。当然，我们仍应旅行、走出去，但不再需要那么频繁。" },
+    { "en": "In the final analysis, we can and should do our part to limit unnecessary travel, whether flying or driving. In order to reduce pollution we all have to make some sacrifices. And with new technologies coming all the time, perhaps changing our behaviour will be easier than we think.", "zh": "归根结底，无论乘飞机还是开车，我们都能够也应该尽自己的一份力，限制不必要的出行。为了减少污染，我们所有人都必须做出一些牺牲。而随着新技术不断涌现，改变我们的行为也许比想象中更容易。" }
+  ],
+  "words": 290,
+  "commentary": [
+    "写作线索：首段，飞行和汽车使用都应该减少；第二段，减少不必要的飞行；第三段，将来的旅行方式，虚拟现实；第四段，同时少开车；末段，总结。",
+    "题目看似比较难、比较专业（飞机对环境的污染程度大小我们不熟悉），但考官在题目中给考生留下了一条活路：We should discourage non-essential flight。取消一切航班是痴人说梦，但是取消非必要的航班却是完全合理的。文章中一定要包含对非必要飞行（non-essential flight）的讨论。"
+  ],
+  "vocab": [
+    { "w": "essential", "ph": "/ɪˈsenʃl/", "pos": "adj.", "zh": "基本的，必须的，本质的" },
+    { "w": "massive", "ph": "/ˈmæsɪv/", "pos": "adj.", "zh": "大规模的，大量的" },
+    { "w": "continent", "ph": "/ˈkɒntɪnənt/", "pos": "n.", "zh": "大陆，洲" },
+    { "w": "countless", "ph": "/ˈkaʊntləs/", "pos": "adj.", "zh": "无数的" },
+    { "w": "destination", "ph": "/ˌdestɪˈneɪʃn/", "pos": "n.", "zh": "目的地" },
+    { "w": "virtually", "ph": "/ˈvɜːtʃuəli/", "pos": "adv.", "zh": "虚拟地" },
+    { "w": "sacrifice", "ph": "/ˈsækrɪfaɪs/", "pos": "n.", "zh": "牺牲" },
+    { "w": "massive / huge amounts of", "zh": "大量的" },
+    { "w": "add to", "zh": "增加" },
+    { "w": "at the expense of = at the cost of", "zh": "在以……为代价" },
+    { "w": "cut back", "zh": "削减" },
+    { "w": "in particular", "zh": "特别地" },
+    { "w": "in person", "zh": "亲自" },
+    { "w": "in the near future", "zh": "在不远的将来" }
+  ],
+  "sentences": [
+    { "en": "Discouraging non-essential flight is a good idea, but not at the expense of limiting use of the car.", "zh": "劝阻非必要飞行是个好主意，但不能以限制汽车使用为代价。" },
+    { "en": "As with the reasons above, technology will make it easier for more people to work remotely.", "zh": "出于上面同样的理由，技术会让更多人更容易地远程工作。" },
+    { "en": "In order to reduce pollution we all have to make some sacrifices.", "zh": "为了减少污染，我们所有人都必须做出一些牺牲。" }
+  ],
+  "sourcePages": "253-255"
+}

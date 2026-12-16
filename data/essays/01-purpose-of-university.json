@@ -1,0 +1,41 @@
+{
+  "id": 1,
+  "slug": "purpose-of-university",
+  "category": "education",
+  "title": "教育目的",
+  "question": "Some people think universities should provide knowledge and skills related to a future career, others think the true function of university is to give access to knowledge for its own sake. What is your opinion of the main function of university?",
+  "questionZh": "有人认为大学应当传授与未来职业相关的知识和技能，也有人认为大学的真正职能是让人纯粹地为知识而求知。你如何看待大学的主要职能？",
+  "paragraphs": [
+    { "en": "Universities are one of the most important institutions in modern society. Post-secondary education provides both general skills and knowledge and sometimes job-specific training. But which of these two should be the main focus? While many people might think the focus should only be jobs, I believe universities play a larger social role.", "zh": "大学是现代社会最重要的机构之一。高等教育既传授通用技能与知识，有时也提供面向具体岗位的培训。但这两者之中，哪一个才应该是重心？许多人或许认为大学的重心只应是就业，我却相信大学承担着更宏大的社会角色。" },
+    { "en": "Let us consider that we live in an information age. If a student wants to learn about accounting or history or other job-specific information, they do not need to sit in a classroom to get it. Nowadays, anyone can get information and knowledge online and can learn on their own. So surely universities aren't needed for this purpose.", "zh": "不妨想想，我们身处信息时代。一个学生如果想学会计、历史或其他岗位特定的知识，并不需要坐在教室里才能获得。如今，任何人都可以在网上获取信息与知识，并自学成才。因此，大学显然不是为这一目的而存在的。" },
+    { "en": "Instead, what universities should focus on is developing critical thinking. Anyone can memorise facts and get on-job training, but not everyone can think and analyse. This is a far more important skill in the real world. To be able to process information, understand it and use it, these are the skills our universities should focus on building.", "zh": "相反，大学应当专注于培养批判性思维。任何人都能背诵事实、接受在职培训，但并非人人都能思考与分析。在现实世界中，这是重要得多的能力。能够处理信息、理解信息并运用信息——这才是大学应当着力培养的技能。" },
+    { "en": "That is not to say that universities should not pay any attention to the workplace. Of course all graduates want to find good work. But if you ask most people in the workplace today, they will tell you that the specific skills required for their jobs were learned on-site. And if you ask most employers what they are looking for in employees, they will tell you that it is a mind that can “think outside of the box.”", "zh": "这并不是说大学完全不必关注职场。当然，所有毕业生都想找到好工作。但如果你去问今天职场上大多数人，他们会告诉你，岗位所需的特定技能是在工作中现场学会的。而如果你去问大多数雇主看重员工的什么，他们会说，是一颗能够“跳出框框思考”的头脑。" },
+    { "en": "So while universities play a role in training people for the workforce, they primarily function as a place for training the mind. What most companies and workforces need are not robots, but creative people who can contribute ideas. Universities should be the driving force in nurturing such people.", "zh": "因此，大学固然在培养劳动人口方面发挥作用，但它的首要职能是做一座训练头脑的场所。大多数公司和劳动力队伍需要的不是机器人，而是能够贡献想法的创造型人才。大学应当成为培育这类人才的推动力。" }
+  ],
+  "words": 292,
+  "commentary": [
+    "写作观点：大学应该培养学生独立思考的能力；因为与工作相关的技能可以自学或在工作当中习得，而且现在公司最需求的是创新型人才。",
+    "本文给读者留下最深刻印象的是全文倒数第2句话：What most companies and workforces need are not robots, but creative people who can contribute ideas. 其中，robots 一词为点睛之笔，意指如果大学一味强调培训学生的工作技能，毕业生的能力将会千篇一律，丧失创造力。robots 虽然是初中级词汇，却占尽本文风流。"
+  ],
+  "vocab": [
+    { "w": "critical thinking", "zh": "批判性思考，创造性思考" },
+    { "w": "workplace", "ph": "/ˈwɜːkpleɪs/", "pos": "n.", "zh": "职场，工作场所" },
+    { "w": "think outside of the box", "zh": "创造性思考（= think creatively）" },
+    { "w": "function", "ph": "/ˈfʌŋkʃn/", "pos": "vi.", "zh": "起作用，行使职责" },
+    { "w": "robot", "ph": "/ˈrəʊbɒt/", "pos": "n.", "zh": "机器人" },
+    { "w": "driving force", "zh": "推动力" },
+    { "w": "nurture", "ph": "/ˈnɜːtʃə(r)/", "pos": "vt.", "zh": "培养，教育" },
+    { "w": "both... and...", "zh": "两者都……" },
+    { "w": "on one's own", "zh": "独立地，主动地" },
+    { "w": "learn about sth.", "zh": "学习（了解）某事" },
+    { "w": "focus on sth.", "zh": "集中，关注" },
+    { "w": "pay attention to sth.", "zh": "注意，关注" },
+    { "w": "play a role in doing sth.", "zh": "在……中起作用" }
+  ],
+  "sentences": [
+    { "en": "Anyone can memorise facts and get on-job training, but not everyone can think and analyse.", "zh": "任何人都能背诵事实、接受在职培训，但并非人人都能思考与分析。" },
+    { "en": "So while universities play a role in training people for the workforce, they primarily function as a place for training the mind.", "zh": "因此，大学固然为劳动人口提供职业训练，但它的首要职能是作为一个训练头脑的地方。" },
+    { "en": "What most companies and workforces need are not robots, but creative people who can contribute ideas.", "zh": "大多数公司和劳动力队伍需要的不是机器人，而是能够贡献想法的创造型人才。" }
+  ],
+  "sourcePages": "204-206"
+}

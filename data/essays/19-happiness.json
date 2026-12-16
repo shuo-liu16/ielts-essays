@@ -1,0 +1,42 @@
+{
+  "id": 19,
+  "slug": "happiness",
+  "category": "culture",
+  "title": "意识形态",
+  "question": "Happiness is very important to individuals but it is very hard to define. Why is happiness hard to define? What is your definition of happiness?",
+  "questionZh": "幸福对个人而言非常重要，却很难定义。为什么幸福难以定义？你对幸福的定义是什么？",
+  "paragraphs": [
+    { "en": "If you ask most people what the most important thing in life is, most will respond, “happiness.” But if you ask people to define happiness, you will soon discover that you get very different answers. How can something so fundamental to all humans be so hard to define? No doubt it has something to do with happiness largely being subjective.", "zh": "如果你问大多数人，生活中最重要的东西是什么，多数人会回答：“幸福。”但如果你请人们给幸福下定义，你很快就会发现自己得到的是截然不同的答案。对全人类都如此根本的一件事，怎么会如此难以定义？毫无疑问，这与幸福在很大程度上是主观的有关。" },
+    { "en": "Happiness is hard to define because what makes us all happy varies so much. One person might like travelling to new places and meeting new people; another person might find happiness in sports and others in other things. Because we all have different personalities and hobbies, it only makes sense that we define happiness in different ways.", "zh": "幸福难以定义，是因为让我们每个人感到幸福的东西千差万别。有人可能喜欢去新的地方旅行、结识新朋友；有人可能在运动中找到幸福，还有人则在别的事情中找到幸福。因为我们每个人都有不同的性格与爱好，我们以不同方式定义幸福，也就不足为奇了。" },
+    { "en": "Personally, happiness means a couple of things to me. One way I define happiness is by the quality of my relationships. When I have good friends I can rely on and people around me who understand me and are loyal to me, I feel happy. It is hard to be happy when alone, so I value my friendships and work hard at them so that when I am feeling down, I know I have the support I need.", "zh": "对我个人而言，幸福意味着几件事。我定义幸福的一种方式，是看我所拥有的人际关系的质量。当我有可以依靠的好朋友，身边有理解我、忠于我的人，我就感到幸福。孤身一人时很难快乐，所以我珍视友谊，并努力经营它们，这样在我情绪低落时，我知道自己拥有所需要的支持。" },
+    { "en": "Another aspect of happiness for me is having work that is meaningful and rewarding. Let me be clear about this: I am not talking about how much money a person makes; that's not real happiness. What I am talking about is being able to use one's skills and feel that one is making a difference. This is a source of real happiness for me.", "zh": "对我而言，幸福的另一个方面是拥有一份有意义、有回报的工作。我要把这一点说清楚：我谈的不是一个人挣多少钱，那不是真正的幸福。我谈的是能够运用自己的技能，并感到自己正在发挥作用。这才是我真正幸福的来源。" },
+    { "en": "To conclude, happiness is a state of being that each of us defines. We do not need to worry about comparing ourselves to others—that only leads to disappointment. Happiness is in our own hands.", "zh": "总之，幸福是一种由我们每个人自己定义的存在状态。我们不必担心与他人比较——那只会带来失望。幸福掌握在我们自己手中。" }
+  ],
+  "words": 292,
+  "commentary": [
+    "写作线索：首段，幸福很难定义；第二段，回答第一个问题；第三段，对我来说友情是幸福；第四段，工作的意义和回报也是幸福；末段，总结。",
+    "题目很抽象，很多学生写不出内容，不是因为想不出，而是不敢写。有学生曾课下对我说：“刘老师，我看完题目后的第一反应是幸福对我来说就是睡觉睡到自然醒，数钱数到手抽筋。我不敢写。”我说写，当然要写。违心地去想、去喊口号既浪费时间又会导致文章空洞，言之无物。你可以写成：幸福之于我，一方面是拥有巨额财富，我可以让我的家人不再挤在 30 平米的房间生活；我可以资助希望小学，帮助贫穷的孩子；我可以给国家的税收作出巨大贡献（数钱数到手抽筋）；另一方面，我希望过一种自由的生活方式，每天不用朝九晚五地挤公交，经常旅游亲近自然，每天早晨让小鸟而不是闹钟把我叫醒（睡觉睡到自然醒）。",
+    "如果你定义幸福是金钱和美女，当然也可以写出两段：（1）拥有成功的事业，为社会做出贡献是幸福；（2）拥有美好的爱情，温暖的家庭是人生最大的幸福。",
+    "另外值得一提的是，本文末句六个平凡单词的组合：Happiness is in our own hands. 让这篇平凡的文章最终触动读者心弦。"
+  ],
+  "vocab": [
+    { "w": "fundamental", "ph": "/ˌfʌndəˈmentl/", "pos": "adj.", "zh": "基础的" },
+    { "w": "subjective", "ph": "/səbˈdʒektɪv/", "pos": "adj.", "zh": "主观的" },
+    { "w": "vary", "ph": "/ˈveəri/", "pos": "v.", "zh": "多样化，变化，不同" },
+    { "w": "loyal", "ph": "/ˈlɔɪəl/", "pos": "adj.", "zh": "忠诚的" },
+    { "w": "meaningful", "ph": "/ˈmiːnɪŋfl/", "pos": "adj.", "zh": "有意义的" },
+    { "w": "rewarding", "ph": "/rɪˈwɔːdɪŋ/", "pos": "adj.", "zh": "有益的，值得的" },
+    { "w": "make sense", "zh": "有意义（说得通）" },
+    { "w": "a couple of", "zh": "几个" },
+    { "w": "rely on", "zh": "依赖，依靠" },
+    { "w": "make a difference", "zh": "起作用" },
+    { "w": "worry about", "zh": "担心" },
+    { "w": "lead to", "zh": "导致" }
+  ],
+  "sentences": [
+    { "en": "Happiness is hard to define because what makes us all happy varies so much.", "zh": "幸福难以定义，是因为让我们每个人感到幸福的东西千差万别。" },
+    { "en": "One person might like travelling to new places and meeting new people; another person might find happiness in sports and others in other things.", "zh": "有人可能喜欢去新的地方旅行、结识新朋友；有人可能在运动中找到幸福，还有人则在别的事情中找到幸福。" },
+    { "en": "Happiness is in our own hands.", "zh": "幸福掌握在我们自己手中。" }
+  ],
+  "sourcePages": "246-248"
+}

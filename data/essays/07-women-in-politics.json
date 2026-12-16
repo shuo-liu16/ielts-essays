@@ -1,0 +1,48 @@
+{
+  "id": 7,
+  "slug": "women-in-politics",
+  "category": "society",
+  "title": "妇女主题",
+  "question": "Some people think we need more female leaders to create world peace and reduce violence. To what extent do you agree?",
+  "questionZh": "有人认为，我们需要更多女性领导者来创造世界和平、减少暴力。你在多大程度上同意这一观点？",
+  "paragraphs": [
+    { "en": "Looking at world leaders it is clear that women are under-represented. Equally clear is that while our world has made progress in many areas, we still have lots of wars and social inequalities. So there exists the perception that if only there were more female leaders, the world would be a better, more peaceful place. Unfortunately, such a conclusion is naive.", "zh": "看看世界各国领导人，女性显然代表性不足。同样明显的是，尽管我们的世界在许多方面取得了进步，却依然充满战争与社会不平等。于是便有一种看法：只要有更多女性领导人，世界就会变得更美好、更和平。遗憾的是，这样的结论未免天真。" },
+    { "en": "First of all, countries with female leaders are no more peaceful on the whole. The reason for this is politics is a tough life. In order for a woman to gain respect and power she has to be aggressive and tough, even tougher than most men. Therefore, in the end, the decisions she makes aren't likely to be any different from those of a man.", "zh": "首先，总体而言，由女性领导的国家并不更和平。原因是政治生活十分严酷。一名女性要想赢得尊重与权力，就必须强硬而果敢，甚至比大多数男性更强硬。因此，归根结底，她所做的决定不太可能与男性有何不同。" },
+    { "en": "The second point to consider is that the root of the problem is much deeper than gender. Violence and wars usually take years and sometimes even decades to handle properly. If we are serious about fixing these problems, we need to look at the underlying issues: racism, poverty, religious tension and so on. Focusing on these problems would be more effective.", "zh": "第二点需要考虑的是，问题的根源远比性别更深。暴力与战争通常需要数年、有时甚至数十年才能妥善处理。如果我们真心想解决这些问题，就必须审视更深层的症结：种族主义、贫困、宗教紧张关系等等。聚焦这些问题才会更有效。" },
+    { "en": "On the other hand, I think we can agree that we should have more women in politics. They are certainly under-represented in this field. The more points of view and various backgrounds we have in politics, the healthier our system and society will be.", "zh": "另一方面，我想我们都同意，政界应当有更多女性。她们在这一领域确实代表性不足。政界拥有的观点与背景越多元，我们的制度与社会就越健康。" },
+    { "en": "So in the end, if we are serious about achieving world peace and reducing violence, we must focus on the root problems and not the gender of our leaders. What we need is for all citizens to become more involved in making societies better instead of just relying on leaders to solve our problems for us.", "zh": "所以归根结底，如果我们认真对待实现世界和平、减少暴力这件事，就必须聚焦根本问题，而不是领导人的性别。我们需要的，是全体公民更积极地参与让社会变得更好，而不是仅仅依赖领导人替我们解决问题。" }
+  ],
+  "words": 287,
+  "commentary": [
+    "写作线索：观点是更多女性应该参与政治，但这并不意味着能促进世界和平。首先女性要成为政要更需要铁腕；其次战争和暴力问题的根源并不是领导人的性别导致的，而是诸如贫穷、种族、宗教等问题产生的。但是个人认为更多的女性进入政坛有好处，政治要体现多元化，要有不同的声音。最后，实现世界更美好要每个公民贡献力量，不能只依赖于几个领导人来为我们解决问题。",
+    "绝妙好文啊！",
+    "短短不到 300 字，讲出四种大道理。虽不能说一字千金，但字字珠玑，文笔与思想双绝。尤其是最后一句，发人深省。难道不是吗，我们总是把对美好将来的希望或多或少地寄托在别人身上，或是缥缈的人生际遇上。别忘了，天行健，君子当自强不息！",
+    "这是我读过最好的雅思写作范文之一，远超《剑桥雅思》中考官范文。",
+    "古人云：朝闻道，夕死可矣。那是怎样的一种欢喜啊。每读好的文章，总有一种莫名的欢喜在胸中沉淀，慢慢酿成一阵感动，久久无法排遣。让我们凝心静气，从头再读一遍，从这几百个英语单词中品味出“自强”这两个中文字来。"
+  ],
+  "vocab": [
+    { "w": "represent", "ph": "/ˌreprɪˈzent/", "pos": "vt.", "zh": "代表" },
+    { "w": "inequality", "ph": "/ˌɪnɪˈkwɒləti/", "pos": "n.", "zh": "不平等" },
+    { "w": "naive", "ph": "/naɪˈiːv/", "pos": "adj.", "zh": "天真的" },
+    { "w": "tough", "ph": "/tʌf/", "pos": "adj.", "zh": "强硬的" },
+    { "w": "aggressive", "ph": "/əˈɡresɪv/", "pos": "adj.", "zh": "激进的，侵略性的" },
+    { "w": "underlying", "ph": "/ˌʌndəˈlaɪɪŋ/", "pos": "adj.", "zh": "根本的" },
+    { "w": "racism", "ph": "/ˈreɪsɪzəm/", "pos": "n.", "zh": "种族主义，种族歧视" },
+    { "w": "religious", "ph": "/rɪˈlɪdʒəs/", "pos": "adj.", "zh": "宗教上的" },
+    { "w": "tension", "ph": "/ˈtenʃn/", "pos": "n.", "zh": "紧张状态，压力" },
+    { "w": "make progress in many areas", "zh": "在许多方面取得进步" },
+    { "w": "in order (for sb.) to", "zh": "为了……" },
+    { "w": "be different from", "zh": "与……不同" },
+    { "w": "take some time to do sth.", "zh": "花时间做某事" },
+    { "w": "fix problems = solve problems", "zh": "解决问题" },
+    { "w": "focus on", "zh": "关注，集中" },
+    { "w": "become involved in", "zh": "参与，卷入" },
+    { "w": "rely on", "zh": "依赖，依靠" }
+  ],
+  "sentences": [
+    { "en": "In order for a woman to gain respect and power she has to be aggressive and tough, even tougher than most men.", "zh": "一名女性要想赢得尊重与权力，就必须强硬而果敢，甚至比大多数男性更强硬。" },
+    { "en": "The more points of view and various backgrounds we have in politics, the healthier our system and society will be.", "zh": "政界拥有的观点与背景越多元，我们的制度与社会就越健康。" },
+    { "en": "What we need is for all citizens to become more involved in making societies better instead of just relying on leaders to solve our problems for us.", "zh": "我们需要的，是全体公民更积极地参与让社会变得更好，而不是仅仅依赖领导人替我们解决问题。" }
+  ],
+  "sourcePages": "218-220"
+}

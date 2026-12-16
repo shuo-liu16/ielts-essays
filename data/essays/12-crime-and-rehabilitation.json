@@ -1,0 +1,39 @@
+{
+  "id": 12,
+  "slug": "crime-and-rehabilitation",
+  "category": "society",
+  "title": "犯罪主题",
+  "question": "Putting criminals into prisons is not an effective way to deal with them. Instead, education and job training should be offered. To what extent do you agree or disagree?",
+  "questionZh": "把罪犯关进监狱并不是对付他们的有效方式，而应当为他们提供教育与职业培训。你在多大程度上同意或不同意？",
+  "paragraphs": [
+    { "en": "How to handle criminals is a problem that all countries and societies face. Traditionally, the approach has been to punish them by placing them in prisons to pay for what they have done. Some, however, advocate for trying to make them better with training and education and it seems they may have a good point.", "zh": "如何处置罪犯，是所有国家和社会都面临的问题。传统做法是把他们关进监狱以示惩罚，让他们为所作所为付出代价。然而，也有人主张通过培训和教育使他们变好，看来他们说得有道理。" },
+    { "en": "First of all, consider all the money that we have to spend to lock people up in jail. It does not seem like a good use of public money if the people do not actually get any better. Because most criminals eventually are let out of prison, our focus should be on making them better citizens.", "zh": "首先，想想我们为把一个人关进监狱要花多少钱。如果这些人实际上并没有变好，这看起来就不像是对公共资金的合理使用。由于大多数罪犯最终都会走出监狱，我们的重点应当放在把他们变成更好的公民上。" },
+    { "en": "In fact, the reason why many people end up in jail in the first place is because they did not have a good education or happy family. So if they can learn job skills they perhaps can find work and feel they can contribute in a positive way. If they do this, they will not need crime. Surely everyone deserves a second chance.", "zh": "事实上，许多人最终锒铛入狱，最初的原因就在于他们没有受过良好教育，或没有一个幸福的家庭。因此，如果他们能学到职业技能，或许就能找到工作，并感到自己能够以积极的方式做出贡献。若能做到这一点，他们就不必再去犯罪。每个人都理应得到第二次机会。" },
+    { "en": "Of course this does not mean that we should be too lenient on criminals. Those who commit crime should still be punished, but during their punishment they should also be treated. If we make an investment in them and show compassion, most will be able to make a new start.", "zh": "当然，这并不意味着我们应对罪犯过于宽大。犯罪的人依然应当受到惩罚，但在惩罚期间也应得到矫治。如果我们对他们进行投入并展现同情，大多数人将能够重新开始。" },
+    { "en": "To summarise, we must make more of an effort to go to the root of the problem. We need to treat criminals as patients and give them the medicine they need: education and training. By giving people the skills for a second chance we can make our society safer and healthier.", "zh": "总之，我们必须更努力地从根源上解决问题。我们需要把罪犯当作病人，给他们所需的良药：教育与培训。通过赋予人们把握第二次机会的技能，我们可以让社会更安全、更健康。" }
+  ],
+  "words": 274,
+  "commentary": [
+    "写作线索：首段，赞同题目观点；第二段，罪犯在监狱里什么都不做是花着纳税人的钱的；第三段，没有接受教育和不幸的家庭是原因，要教育，要给他们机会；第四段，当然要惩罚，但惩罚和治疗并用；末段，总结。",
+    "好文章。末段第二句的比喻给本文增色不少：We need to treat criminals as patients and give them the medicine they need: education and training. 十分贴切。"
+  ],
+  "vocab": [
+    { "w": "punish", "ph": "/ˈpʌnɪʃ/", "pos": "vt.", "zh": "惩罚，处罚" },
+    { "w": "advocate", "ph": "/ˈædvəkeɪt/", "pos": "vt.", "zh": "提倡" },
+    { "w": "jail = prison", "ph": "/dʒeɪl/", "pos": "n.", "zh": "监狱" },
+    { "w": "lenient", "ph": "/ˈliːniənt/", "pos": "adj.", "zh": "宽大的，仁慈的" },
+    { "w": "compassion", "ph": "/kəmˈpæʃn/", "pos": "n.", "zh": "同情" },
+    { "w": "patient", "ph": "/ˈpeɪʃnt/", "pos": "n.", "zh": "病人" },
+    { "w": "in jail", "zh": "监禁" },
+    { "w": "end up", "zh": "最后结果（是）" },
+    { "w": "commit crime", "zh": "犯罪" },
+    { "w": "make an investment in...", "zh": "投资于……" },
+    { "w": "make an effort to do", "zh": "努力去做" }
+  ],
+  "sentences": [
+    { "en": "In fact, the reason why many people end up in jail in the first place is because they did not have a good education or happy family.", "zh": "事实上，许多人最终锒铛入狱，最初的原因就在于他们没有受过良好教育，或没有一个幸福的家庭。" },
+    { "en": "We need to treat criminals as patients and give them the medicine they need: education and training.", "zh": "我们需要把罪犯当作病人，给他们所需的良药：教育与培训。" },
+    { "en": "By giving people the skills for a second chance we can make our society safer and healthier.", "zh": "通过赋予人们把握第二次机会的技能，我们可以让社会更安全、更健康。" }
+  ],
+  "sourcePages": "231-232"
+}

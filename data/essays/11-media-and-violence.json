@@ -1,0 +1,44 @@
+{
+  "id": 11,
+  "slug": "media-and-violence",
+  "category": "society",
+  "title": "媒体主题",
+  "question": "Today, there are more images of disasters and violence in the media. What are the causes and what are your solutions?",
+  "questionZh": "如今，媒体上出现越来越多灾难与暴力的画面。原因是什么？你有什么解决办法？",
+  "paragraphs": [
+    { "en": "Footage of plane crashes, earthquake victims and violent crimes... these are just some of the images that flash across our TV screens daily. But are the problems getting worse or is it just that there is more coverage? I feel the problem is more about media and us, the viewers.", "zh": "飞机失事的镜头、地震受灾者的画面、暴力犯罪的情景……这些只是每天在我们电视屏幕上闪过的部分画面。可到底是问题本身在恶化，还是仅仅报道变多了？我认为，问题更多出在媒体和我们这些观众身上。" },
+    { "en": "There have always been disasters, both natural and manmade; this is not new. But a 24-hour, non-stop international news cycle sometimes gives the impression that things are getting worse. Every day and every hour we are flooded with negative news leading some to believe that society is spinning out of control.", "zh": "灾难一直都有，无论天灾还是人祸，这并非新鲜事。但一天 24 小时不间断的国际新闻循环，有时会给人一种事情正在恶化的印象。每一天、每一小时，我们都被负面新闻淹没，这让一些人相信社会正在失控。" },
+    { "en": "As a result, the more violence and depressing scenes we see and read about, the more cynical and pessimistic we are likely to become. Moreover, with each negative news story, the more “normal” it all seems. The result is a kind of addiction to bad news, where we see bad things and sometimes even gradually accept them.", "zh": "结果，我们看到、读到的暴力与压抑场景越多，就可能变得越发愤世嫉俗、越发悲观。而且，每一则负面新闻都让这一切显得更加“正常”。其结果是对坏消息的一种上瘾：我们目睹坏事，有时甚至逐渐接受了它们。" },
+    { "en": "So the problem really stems from the relationship between viewers and media networks. Media is a business and evidently they feel that bad news is popular. Of course the media has a responsibility to report negative news, but they should not overdo it in order to hook viewers. They need to offer, and we need to demand, more balanced coverage.", "zh": "所以，问题其实源于观众与媒体网络之间的关系。媒体是一门生意，显然它们觉得坏消息受欢迎。当然，媒体有责任报道负面新闻，但不应为了吸引观众而做得过分。它们需要提供、我们也需要要求更平衡的报道。" },
+    { "en": "So, finally, media networks should offer a mix of news stories. Realising that we, as viewers, have a choice to decide what we watch and how it affects us, is critical if we wish to address the root problem.", "zh": "因此，最后，媒体网络应当提供多种类型的新闻报道。如果我们希望解决根本问题，认识到作为观众的我们有选择权——决定自己看什么以及它如何影响我们——至关重要。" }
+  ],
+  "words": 257,
+  "commentary": [
+    "写作线索：首段，现象引入；第二段，大家感觉社会失控；第三段，悲观后习以为常；第四段，媒体和读者关系造成问题；末段，解决方式。",
+    "本文有些跑题。前三段花了笔墨描写媒体负面过多造成的影响（effects）。而题目是要讨论原因（causes）和解决办法（solutions）。没有让加汉老师修改，就是想让大家看看，高手也会跑题，考场上审题要慎重！严格来说本文重心安排不当，扣 1 分，得 8 分。",
+    "所以我们应该在文章主体着重写出媒体负面新闻多的原因，比如：（1）媒体负面新闻多是媒体开放、进步导致，敢于揭露社会问题；（2）人类天性喜欢传播坏消息，好事不出门，坏事传千里；（3）媒体公司追逐利润，既然负面关注度高，媒体就强调，来吸引广告。解决之道是：政府指导，传媒公司要承担社会责任，公民要有乐观的人生态度。（参考本书第 181 页我写的范文）"
+  ],
+  "vocab": [
+    { "w": "footage", "ph": "/ˈfʊtɪdʒ/", "pos": "n.", "zh": "镜头" },
+    { "w": "victim", "ph": "/ˈvɪktɪm/", "pos": "n.", "zh": "受害人" },
+    { "w": "coverage", "ph": "/ˈkʌvərɪdʒ/", "pos": "n.", "zh": "新闻报道" },
+    { "w": "cynical", "ph": "/ˈsɪnɪkl/", "pos": "adj.", "zh": "愤世嫉俗的" },
+    { "w": "pessimistic", "ph": "/ˌpesɪˈmɪstɪk/", "pos": "adj.", "zh": "悲观的" },
+    { "w": "addiction", "ph": "/əˈdɪkʃn/", "pos": "n.", "zh": "上瘾" },
+    { "w": "overdo", "ph": "/ˌəʊvəˈduː/", "pos": "vt.", "zh": "做得过分" },
+    { "w": "hook", "ph": "/hʊk/", "pos": "v.", "zh": "钩住，吸引" },
+    { "w": "be flooded with = be filled with", "zh": "充满着，充斥着" },
+    { "w": "spin out of control", "zh": "事态发展失控" },
+    { "w": "as a result", "zh": "结果" },
+    { "w": "stem from = result from", "zh": "源于" },
+    { "w": "the relationship between... and...", "zh": "两者间的关系" },
+    { "w": "have a responsibility to do sth.", "zh": "有责任去做某事" },
+    { "w": "address the problem = solve the problem", "zh": "解决问题" }
+  ],
+  "sentences": [
+    { "en": "But a 24-hour, non-stop international news cycle sometimes gives the impression that things are getting worse.", "zh": "但一天 24 小时不间断的国际新闻循环，有时会给人一种事情正在恶化的印象。" },
+    { "en": "As a result, the more violence and depressing scenes we see and read about, the more cynical and pessimistic we are likely to become.", "zh": "结果，我们看到、读到的暴力与压抑场景越多，就可能变得越发愤世嫉俗、越发悲观。" },
+    { "en": "Realising that we, as viewers, have a choice to decide what we watch and how it affects us, is critical if we wish to address the root problem.", "zh": "如果我们希望解决根本问题，认识到作为观众的我们有选择权——决定自己看什么以及它如何影响我们——至关重要。" }
+  ],
+  "sourcePages": "227-229"
+}

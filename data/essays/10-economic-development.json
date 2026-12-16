@@ -1,0 +1,45 @@
+{
+  "id": 10,
+  "slug": "economic-development",
+  "category": "society",
+  "title": "经济发展",
+  "question": "Economic progress is one way to measure the success of a country, while some people think there are other factors. What other factors should be considered? Within these factors, do you think any one is more important than the others?",
+  "questionZh": "经济进步是衡量一个国家成功与否的一种方式，而有人认为还有其他因素。还应考虑哪些因素？在这些因素中，你认为有哪一个比其他因素更重要吗？",
+  "paragraphs": [
+    { "en": "We are all used to the terms “developed” and “developing” when describing a country's progress. While these are useful words, however, they do not entirely capture all of the factors that measure how a country grows and changes. While economic indicators are important, we should also look at non-material progress for a complete picture.", "zh": "在描述一个国家的进步时，我们都习惯了“发达”与“发展中”这样的说法。然而，这些词虽然有用，却没有完整涵盖衡量一个国家如何发展与变化的所有因素。经济指标固然重要，但要看到全貌，我们还应关注非物质层面的进步。" },
+    { "en": "One of the most important factors outside of economics is how people treat each other. If a country's citizens are friendly and warm and kind to one another then it says something positive about their character. This also is connected to education. The caliber of people that a country produces is almost certainly related to its education system.", "zh": "经济之外最重要的因素之一，是人们如何对待彼此。如果一个国家的公民彼此友善、热情、仁爱，那就说明了他们品格中积极的一面。这也与教育有关。一个国家培养出怎样素质的人，几乎必然与它的教育体系相关。" },
+    { "en": "Another important indicator is social programmes and services. For example, if a country has good health care and social services then it is fair to say that that country has a high set of values and conscience. If a person loses a job but can get assistance, or a minority still has an equal opportunity of success, then we can say this country is advanced.", "zh": "另一个重要指标是社会项目与服务。例如，如果一个国家拥有良好的医疗保健与社会服务，那么就完全可以认为这个国家拥有高尚的价值观与良知。如果一个人失业后能得到救助，或者少数群体仍享有平等的成功机会，我们就可以说这个国家是先进的。" },
+    { "en": "A final thing to look at is how that country is perceived by other nations. If it is a peaceful country and treats others fairly, it will also be respected and this is a sign of success. And vice versa. While it is hard to say which of these factors is most important, we can draw the conclusion that it has to do with “values”.", "zh": "最后要看的，是其他国家如何看待这个国家。如果它是一个和平的国家，公平地对待他国，它也会受到尊重，而这正是成功的标志；反之亦然。虽然很难说这些因素中哪一个最重要，但我们可以得出结论：它与“价值观”有关。" },
+    { "en": "So, to conclude, a country must have high principles if it wishes to be truly considered successful. Of course economics is still an important benchmark, but it is not the only one. Surely what makes a country great is not its GDP or modern buildings, but how civilised it is.", "zh": "因此，总而言之，一个国家若想被真正视为成功，就必须拥有崇高的原则。经济当然仍是重要的基准，但它并非唯一。让一个国家伟大的，显然不是它的 GDP 或现代建筑，而是它的文明程度。" }
+  ],
+  "words": 291,
+  "commentary": [
+    "写作线索：首段，经济指标不全面；第二段，人际关系，和教育相关；第三段，社会福利和公平；第四段，国际形象；末段，总结。",
+    "本文条理清晰。第二、三、四段每段首句为该段中心句，而每段第二句话都用 if 引导来诠释中心句含义。",
+    "其实该题目的思维不难扩展，衡量国家成功的指标除了经济，还可以提国民的受教育程度；科技创新程度；健康的生活方式；工作生活的压力；民主化（democracy）进程；犯罪率；环境保护；媒体开放等。其实社会类话题都可代入。"
+  ],
+  "vocab": [
+    { "w": "measure", "ph": "/ˈmeʒə(r)/", "pos": "vt.", "zh": "测量，估量" },
+    { "w": "indicator", "ph": "/ˈɪndɪkeɪtə(r)/", "pos": "n.", "zh": "指标" },
+    { "w": "treat", "ph": "/triːt/", "pos": "vt.", "zh": "对待" },
+    { "w": "character", "ph": "/ˈkærəktə(r)/", "pos": "n.", "zh": "品质，性格" },
+    { "w": "caliber", "ph": "/ˈkælɪbə(r)/", "pos": "n.", "zh": "才干" },
+    { "w": "fair", "ph": "/feə(r)/", "pos": "adj.", "zh": "合理的，公平的" },
+    { "w": "conscience", "ph": "/ˈkɒnʃəns/", "pos": "n.", "zh": "良心，道德心" },
+    { "w": "perceive", "ph": "/pəˈsiːv/", "pos": "v.", "zh": "认知，理解" },
+    { "w": "principle", "ph": "/ˈprɪnsəpl/", "pos": "n.", "zh": "原则，原理" },
+    { "w": "benchmark", "ph": "/ˈbentʃmɑːk/", "pos": "n.", "zh": "基准" },
+    { "w": "look at = consider", "zh": "考虑" },
+    { "w": "one another", "zh": "彼此，相互" },
+    { "w": "be connected to", "zh": "和……有联系" },
+    { "w": "be related to", "zh": "和……有关系" },
+    { "w": "vice versa", "zh": "反之亦然" },
+    { "w": "draw a conclusion", "zh": "得出结论" }
+  ],
+  "sentences": [
+    { "en": "While these are useful words, however, they do not entirely capture all of the factors that measure how a country grows and changes.", "zh": "然而，这些词虽然有用，却没有完整涵盖衡量一个国家如何发展与变化的所有因素。" },
+    { "en": "If a person loses a job but can get assistance, or a minority still has an equal opportunity of success, then we can say this country is advanced.", "zh": "如果一个人失业后能得到救助，或者少数群体仍享有平等的成功机会，我们就可以说这个国家是先进的。" },
+    { "en": "Surely what makes a country great is not its GDP or modern buildings, but how civilised it is.", "zh": "让一个国家伟大的，显然不是它的 GDP 或现代建筑，而是它的文明程度。" }
+  ],
+  "sourcePages": "225-227"
+}
